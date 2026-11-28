@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rb117521197970797899@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270124T100000
+DTEND;TZID=America/Vancouver:20270124T130000
+SUMMARY:Legacy Pre-Rift 2 @ The Card Corner
+LOCATION:5262 Argyle St\, Port Alberni\, BC V9Y 1T9\, Canada
+DESCRIPTION:Pre-Rift\nThe Card Corner & Games\, Port Alberni\n16 of 16 spot
+ s left\n$40.00 CAD\nSign up: https://playriftbound.com/en-US/events/117521
+ 197970797899
+URL:https://playriftbound.com/en-US/events/117521197970797899
+CATEGORIES:Pre-Rift
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
