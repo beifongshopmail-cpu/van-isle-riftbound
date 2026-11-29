@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T08:22:49.927Z",
- "generated_local": "2026-11-29T01:22:49-07:00",
+ "generated_at": "2026-11-29T21:10:57.832Z",
+ "generated_local": "2026-11-29T14:10:57-07:00",
  "window_start": "2026-11-29T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 63,
   "unique": 71,
-  "prev_unique": 75,
+  "prev_unique": 71,
   "recent": [
    {
     "d": "2026-11-16",
@@ -233,8 +233,8 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-11-28",
-  "listed": 67,
+  "run": "2026-11-29",
+  "listed": 69,
   "added": 8,
   "error": null
  },
@@ -253,7 +253,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 3,
+   "reg": 5,
    "cents": 600,
    "currency": "USD",
    "updated": null,
@@ -278,7 +278,7 @@
    "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 1,
+   "reg": 2,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -338,7 +338,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -440,7 +440,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -517,7 +517,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -644,7 +644,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?lat=48.4371&lng=-123.3597",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -746,7 +746,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -848,7 +848,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?lat=48.4371&lng=-123.3597",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -975,7 +975,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
@@ -1052,7 +1052,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations",
-   "conf": "2026-11-28",
+   "conf": "2026-11-29",
    "swiss": null,
    "cut": null
   },
