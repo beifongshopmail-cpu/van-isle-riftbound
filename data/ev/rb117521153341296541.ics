@@ -6,13 +6,14 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:rb117521153341296541@van-isle-riftbound
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=America/Vancouver:20270123T180000
-DTEND;TZID=America/Vancouver:20270123T210000
+DTSTART;TZID=America/Vancouver:20270123T170000
+DTEND;TZID=America/Vancouver:20270123T200000
 SUMMARY:Legacy Pre-Rift at Colossal Cards & Collectables Courtenay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
-DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Courtenay\n15 of 18 s
- pots left\n$40.00 CAD\nSign up: https://playriftbound.com/en-US/events/117
- 521153341296541
+DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Courtenay\nStarts at 
+ the store's usual time\; PlayRiftbound shows 6:00 PM\n15 of 18 spots left\
+ n$40.00 CAD\nSign up: https://playriftbound.com/en-US/events/1175211533412
+ 96541
 URL:https://playriftbound.com/en-US/events/117521153341296541
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED

@@ -3,6 +3,54 @@
  "days": 30,
  "events": [
   {
+   "id": "rb117686232929200593",
+   "name": "saturday evening nexus night",
+   "type": "nexus",
+   "start": "2026-11-28T18:00:00-07:00",
+   "day": "2026-11-28",
+   "venue": "Everything Games",
+   "city": "Langford",
+   "store": "Everything Games",
+   "region": "victoria",
+   "sid": 16866
+  },
+  {
+   "id": "rb117497239560280331",
+   "name": "Nexus Night's at Colossal Cards & Collectables Courtenay",
+   "type": "nexus",
+   "start": "2026-11-28T17:00:00-07:00",
+   "day": "2026-11-28",
+   "venue": "Colossal Cards & Collectables",
+   "city": "Courtenay",
+   "store": "Colossal Courtenay",
+   "region": "island",
+   "sid": 902
+  },
+  {
+   "id": "rb117525530886497800",
+   "name": "North Park Picture Framing and Collectables Nexus Nights",
+   "type": "nexus",
+   "start": "2026-11-28T12:00:00-07:00",
+   "day": "2026-11-28",
+   "venue": "North Park Picture Framing and Collectables",
+   "city": "Victoria",
+   "store": "North Park Framing",
+   "region": "victoria",
+   "sid": 18437
+  },
+  {
+   "id": "rb117690424724513428",
+   "name": "Nexus Night",
+   "type": "nexus",
+   "start": "2026-11-28T10:30:00-07:00",
+   "day": "2026-11-28",
+   "venue": "Elite4 Games",
+   "city": "Langford",
+   "store": "Elite4",
+   "region": "victoria",
+   "sid": "019fb060-927e-7709-b9cb-32c53ec8c895"
+  },
+  {
    "id": "rb117525468546556104",
    "name": "North Park Picture Framing and Collectables Open Play",
    "type": "open",
@@ -430,17 +478,6 @@
    "type": "nexus",
    "start": "2026-10-31T12:00:00-07:00",
    "day": "2026-10-31",
-   "venue": "North Park Picture Framing and Collectables",
-   "store": "North Park Framing",
-   "region": "victoria",
-   "sid": 18437
-  },
-  {
-   "id": "rb117473617815091551",
-   "name": "Thursday Casual Nexus Nights @ North Park Picture Framing and Collectables",
-   "type": "nexus",
-   "start": "2026-10-29T18:00:00-07:00",
-   "day": "2026-10-29",
    "venue": "North Park Picture Framing and Collectables",
    "store": "North Park Framing",
    "region": "victoria",
