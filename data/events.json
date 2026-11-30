@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-29T21:10:57.832Z",
- "generated_local": "2026-11-29T14:10:57-07:00",
- "window_start": "2026-11-29T07:00:00.000Z",
+ "generated_at": "2026-11-30T09:32:17.551Z",
+ "generated_local": "2026-11-30T02:32:17-07:00",
+ "window_start": "2026-11-30T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 46,
-   "added": 46
+   "returned": 44,
+   "added": 44
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 63,
-  "unique": 71,
+  "fetched": 61,
+  "unique": 69,
   "prev_unique": 71,
   "recent": [
-   {
-    "d": "2026-11-16",
-    "n": 69
-   },
    {
     "d": "2026-11-17",
     "n": 69
@@ -218,6 +214,10 @@
    {
     "d": "2026-11-29",
     "n": 71
+   },
+   {
+    "d": "2026-11-30",
+    "n": 69
    }
   ]
  },
@@ -241,56 +241,6 @@
  "other_towns": [],
  "events": [
   {
-   "id": "rb117686218318339205",
-   "name": "Sunday morning Nexus \"night\"",
-   "type": "nexus",
-   "start": "2026-11-29T11:30:00-07:00",
-   "end": null,
-   "day": "2026-11-29",
-   "time": "11:30 AM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
-   "region": "victoria",
-   "cap": 24,
-   "reg": 5,
-   "cents": 600,
-   "currency": "USD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 16866,
-   "store": "Everything Games",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "rb117454304230078174",
-   "name": "Skyhaven Sunday Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-29T17:00:00-07:00",
-   "end": null,
-   "day": "2026-11-29",
-   "time": "5:00 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
-   "region": "victoria",
-   "cap": 24,
-   "reg": 2,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
    "id": "rb117695613790293772",
    "name": "Nexus Night November wk5",
    "type": "nexus",
@@ -303,7 +253,7 @@
    "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
    "region": "victoria",
    "cap": 14,
-   "reg": 0,
+   "reg": 1,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
