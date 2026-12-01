@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st267062670767@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20261219T130000
+DTEND;TZID=America/Vancouver:20261219T160000
+SUMMARY:Nexus Cup
+LOCATION:Elite4 Games
+DESCRIPTION:Event\nElite4 Games\, Langford\n$25.00 CAD\nFrom the store's ow
+ n post\, not on PlayRiftbound. Check with the store before you go.\nThe po
+ st: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=
+ 48.4371&lng=-123.3597
+URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
+ 8.4371&lng=-123.3597
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
