@@ -474,28 +474,6 @@
    "store": "AJ's",
    "region": "island",
    "sid": 21894
-  },
-  {
-   "id": "rb117454295314157802",
-   "name": "Skyhaven Sunday Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-01T18:00:00-07:00",
-   "day": "2026-11-01",
-   "venue": "Skyhaven Games",
-   "store": "Skyhaven",
-   "region": "victoria",
-   "sid": 4294
-  },
-  {
-   "id": "rb117509539459382429",
-   "name": "Sunday morning nexus night",
-   "type": "nexus",
-   "start": "2026-11-01T12:30:00-07:00",
-   "day": "2026-11-01",
-   "venue": "Everything Games",
-   "store": "Everything Games",
-   "region": "victoria",
-   "sid": 16866
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-01T17:05:23.475Z",
- "generated_local": "2026-12-01T10:05:23-07:00",
- "window_start": "2026-12-01T07:00:00.000Z",
+ "generated_at": "2026-12-02T11:37:05.478Z",
+ "generated_local": "2026-12-02T04:37:05-07:00",
+ "window_start": "2026-12-02T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 43,
-   "added": 43
+   "returned": 46,
+   "added": 46
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 60,
-  "unique": 97,
-  "prev_unique": 98,
+  "fetched": 63,
+  "unique": 99,
+  "prev_unique": 97,
   "recent": [
-   {
-    "d": "2026-11-18",
-    "n": 68
-   },
    {
     "d": "2026-11-19",
     "n": 67
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-01",
     "n": 97
+   },
+   {
+    "d": "2026-12-02",
+    "n": 99
    }
   ]
  },
@@ -235,37 +235,35 @@
  "store_posts": {
   "run": "2026-12-01",
   "listed": 100,
-  "added": 37,
+  "added": 36,
   "error": null
  },
  "other_towns": [],
  "events": [
   {
-   "id": "st113443543340",
-   "name": "Riftbound Casual Nights",
-   "type": "open",
-   "start": "2026-12-01T17:00:00-07:00",
-   "end": "2026-12-01T20:00:00-07:00",
-   "day": "2026-12-01",
-   "time": "5:00 PM",
-   "venue": "Rotty's Creations",
+   "id": "rb117712766756660356",
+   "name": "Gauntlet Games Nexus Night",
+   "type": "nexus",
+   "start": "2026-12-02T18:00:00-07:00",
+   "end": null,
+   "day": "2026-12-02",
+   "time": "6:00 PM",
+   "venue": "Gauntlet Games",
    "city": "Victoria",
-   "address": "",
+   "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
+   "cap": 16,
+   "reg": 1,
+   "cents": 500,
    "currency": "CAD",
    "updated": null,
    "round": null,
-   "wins": null,
-   "sid": "st-rottys-creations-victoria",
-   "store": "Rotty's",
-   "src": "store",
-   "url": "https://www.facebook.com/RottysCreations",
-   "conf": "2026-12-01",
-   "swiss": null,
-   "cut": null
+   "wins": 2,
+   "sid": 2069,
+   "store": "Gauntlet",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117525494149950795",
@@ -384,7 +382,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 11,
+   "reg": 12,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -449,6 +447,31 @@
    "conf": "2026-12-01",
    "swiss": null,
    "cut": null
+  },
+  {
+   "id": "rb117714263375500960",
+   "name": "sunday morning Nexus \"Night\"",
+   "type": "nexus",
+   "start": "2026-12-06T11:30:00-07:00",
+   "end": null,
+   "day": "2026-12-06",
+   "time": "11:30 AM",
+   "venue": "Everything Games",
+   "city": "Langford",
+   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
+   "region": "victoria",
+   "cap": 23,
+   "reg": 1,
+   "cents": 600,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": 16866,
+   "store": "Everything Games",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "st041771667997",
@@ -580,6 +603,31 @@
    "conf": "2026-12-01",
    "swiss": null,
    "cut": null
+  },
+  {
+   "id": "rb117712772821240876",
+   "name": "Gauntlet Games Nexus Night",
+   "type": "nexus",
+   "start": "2026-12-09T18:00:00-07:00",
+   "end": null,
+   "day": "2026-12-09",
+   "time": "6:00 PM",
+   "venue": "Gauntlet Games",
+   "city": "Victoria",
+   "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
+   "region": "victoria",
+   "cap": 16,
+   "reg": 0,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": 2069,
+   "store": "Gauntlet",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117525496661669390",
