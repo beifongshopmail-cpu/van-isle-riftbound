@@ -3,6 +3,30 @@
  "days": 30,
  "events": [
   {
+   "id": "rb117717951222894373",
+   "name": "weekly Nexus Night",
+   "type": "nexus",
+   "start": "2026-12-02T19:00:00-07:00",
+   "day": "2026-12-02",
+   "venue": "Sports Card Alley",
+   "city": "Nanaimo",
+   "store": "Sports Card Alley",
+   "region": "island",
+   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e"
+  },
+  {
+   "id": "rb117712766756660356",
+   "name": "Gauntlet Games Nexus Night",
+   "type": "nexus",
+   "start": "2026-12-02T18:00:00-07:00",
+   "day": "2026-12-02",
+   "venue": "Gauntlet Games",
+   "city": "Victoria",
+   "store": "Gauntlet",
+   "region": "victoria",
+   "sid": 2069
+  },
+  {
    "id": "rb117695613790293772",
    "name": "Nexus Night November wk5",
    "type": "nexus",

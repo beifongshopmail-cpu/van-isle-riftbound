@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:rb117521202345106581@van-isle-riftbound
-DTSTAMP:20261202T222758Z
+DTSTAMP:20261203T154042Z
 DTSTART:20270123T170000Z
 DTEND:20270123T200000Z
 SUMMARY:Legacy Pre-Rift 1 @ The Card Corner
 LOCATION:5262 Argyle St\, Port Alberni\, BC V9Y 1T9\, Canada
 DESCRIPTION:Pre-Rift\nThe Card Corner & Games\, Port Alberni\n16 of 16 spot
- s left\, checked Dec 2\, 3:27 PM\n$40.00 CAD\nSign up: https://playriftbou
+ s left\, checked Dec 3\, 8:40 AM\n$40.00 CAD\nSign up: https://playriftbou
  nd.com/en-US/events/117521202345106581
 URL:https://playriftbound.com/en-US/events/117521202345106581
 CATEGORIES:Pre-Rift
@@ -26,13 +26,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521197970797899@van-isle-riftbound
-DTSTAMP:20261202T222758Z
+DTSTAMP:20261203T154042Z
 DTSTART:20270124T170000Z
 DTEND:20270124T200000Z
 SUMMARY:Legacy Pre-Rift 2 @ The Card Corner
 LOCATION:5262 Argyle St\, Port Alberni\, BC V9Y 1T9\, Canada
 DESCRIPTION:Pre-Rift\nThe Card Corner & Games\, Port Alberni\n16 of 16 spot
- s left\, checked Dec 2\, 3:27 PM\n$40.00 CAD\nSign up: https://playriftbou
+ s left\, checked Dec 3\, 8:40 AM\n$40.00 CAD\nSign up: https://playriftbou
  nd.com/en-US/events/117521197970797899
 URL:https://playriftbound.com/en-US/events/117521197970797899
 CATEGORIES:Pre-Rift
