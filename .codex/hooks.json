@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /c/dev/rb-tools/session-check.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
