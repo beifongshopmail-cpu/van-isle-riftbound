@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:st512449021111@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20261206T000000Z
 DTEND:20261206T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -28,7 +28,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st738602872898@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20261213T000000Z
 DTEND:20261213T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -45,14 +45,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117089949356892554@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20261213T220000Z
 DTEND:20261214T010000Z
 SUMMARY:Radiance Summoner Skirmish II @ Colossal Cards & Collectables Court
  enay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Summoner Skirmish\nColossal Cards & Collectables\, Courtenay\n2
- 5 of 32 spots left\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https:/
+ 6 of 32 spots left\, checked Dec 5\, 2:10 PM\n$10.00 CAD\nSign up: https:/
  /playriftbound.com/en-US/events/117089949356892554
 URL:https://playriftbound.com/en-US/events/117089949356892554
 CATEGORIES:Summoner Skirmish
@@ -61,7 +61,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st150174365196@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:Radiance Summoner Skirmish II
@@ -77,7 +77,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st764236295450@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20261220T000000Z
 DTEND:20261220T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -94,7 +94,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st684775549422@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20261227T000000Z
 DTEND:20261227T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -111,7 +111,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st136927922810@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20270103T000000Z
 DTEND:20270103T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -128,14 +128,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521153341296541@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Legacy Pre-Rift at Colossal Cards & Collectables Courtenay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Courtenay\nStarts at 
  the store's usual time\; PlayRiftbound shows 6:00 PM\n15 of 18 spots left\
- , checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbound.com/
+ , checked Dec 5\, 2:10 PM\n$40.00 CAD\nSign up: https://playriftbound.com/
  en-US/events/117521153341296541
 URL:https://playriftbound.com/en-US/events/117521153341296541
 CATEGORIES:Pre-Rift
@@ -144,13 +144,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521159788400579@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20270124T190000Z
 DTEND:20270124T220000Z
 SUMMARY:Legacy Pre-Rift At Colossal Cards & Collectables Courtenay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Courtenay\n17 of 18 s
- pots left\, checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playrift
+ pots left\, checked Dec 5\, 2:10 PM\n$40.00 CAD\nSign up: https://playrift
  bound.com/en-US/events/117521159788400579
 URL:https://playriftbound.com/en-US/events/117521159788400579
 CATEGORIES:Pre-Rift
@@ -159,13 +159,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521173340655612@van-isle-riftbound
-DTSTAMP:20261205T085117Z
+DTSTAMP:20261205T211026Z
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:Legacy Nexus Cup 2v2 At Colossal Cards & Collectables
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Event\nColossal Cards & Collectables\, Courtenay\n32 of 32 spot
- s left\, checked Dec 5\, 1:51 AM\n$15.00 CAD\nSign up: https://playriftbou
+ s left\, checked Dec 5\, 2:10 PM\n$15.00 CAD\nSign up: https://playriftbou
  nd.com/en-US/events/117521173340655612
 URL:https://playriftbound.com/en-US/events/117521173340655612
 CATEGORIES:Event
