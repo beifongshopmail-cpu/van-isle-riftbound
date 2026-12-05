@@ -10,42 +10,8 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:st937388459128@van-isle-riftbound
-DTSTAMP:20261204T212340Z
-DTSTART:20261205T001500Z
-DTEND:20261205T031500Z
-SUMMARY:Nexus Night December WK1
-LOCATION:Colossal Cards & Collectables
-DESCRIPTION:Event\nColossal Cards & Collectables\, Victoria\n$5.00 CAD\nFro
- m the store's own post\, not on PlayRiftbound. Check with the store before
-  you go.\nThe post: https://playriftbound.com/en-US/events?q=Victoria%2C+B
- C%2C+Canada&lat=48.4371&lng=-123.3597
-URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
- 8.4371&lng=-123.3597
-CATEGORIES:Event
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:st051029214640@van-isle-riftbound
-DTSTAMP:20261204T212340Z
-DTSTART:20261205T013000Z
-DTEND:20261205T043000Z
-SUMMARY:Nexus Night
-LOCATION:Skyhaven Games
-DESCRIPTION:Event\nSkyhaven Games\, Victoria\n$10.00 CAD\nFrom the store's 
- own post\, not on PlayRiftbound. Check with the store before you go.\nThe 
- post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&la
- t=48.4371&lng=-123.3597
-URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
- 8.4371&lng=-123.3597
-CATEGORIES:Event
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:st206795776810@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261205T180000Z
 DTEND:20261206T000000Z
 SUMMARY:Riftbound Draft Skirmish
@@ -62,7 +28,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st676260928648@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261205T190000Z
 DTEND:20261206T010000Z
 SUMMARY:Riftbound Draft Skirmish 2
@@ -79,13 +45,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117525536241111948@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:North Park Picture Framing and Collectables Nexus Nights
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Nexus Nights\nNorth Park Picture Framing and Collectables\, Vic
- toria\n28 of 28 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: 
+ toria\n27 of 28 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: 
  https://playriftbound.com/en-US/events/117525536241111948
 URL:https://playriftbound.com/en-US/events/117525536241111948
 CATEGORIES:Nexus Nights
@@ -94,13 +60,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117185651823198962@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261205T190000Z
 DTEND:20261205T220000Z
 SUMMARY:Skirmish at The Fort
 LOCATION:250 Jubilee St\, Duncan\, BC V9L 1W8\, Canada
-DESCRIPTION:Summoner Skirmish\nThe Fort Game Cafe\, Duncan\n1 of 16 spots l
- eft\, checked Dec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound.
+DESCRIPTION:Summoner Skirmish\nThe Fort Game Cafe\, Duncan\n3 of 16 spots l
+ eft\, checked Dec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound.
  com/en-US/events/117185651823198962
 URL:https://playriftbound.com/en-US/events/117185651823198962
 CATEGORIES:Summoner Skirmish
@@ -109,7 +75,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st639679550654@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261205T193000Z
 DTEND:20261205T223000Z
 SUMMARY:Nexus Night December WK1
@@ -126,7 +92,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st512449021111@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261206T000000Z
 DTEND:20261206T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -143,7 +109,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st131290905594@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261206T020000Z
 DTEND:20261206T050000Z
 SUMMARY:Riftbound Saturday
@@ -158,13 +124,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117714263375500960@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261206T183000Z
 DTEND:20261206T213000Z
 SUMMARY:sunday morning Nexus "Night"
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
-DESCRIPTION:Nexus Nights\nEverything Games\, Langford\n22 of 23 spots left\
- , checked Dec 4\, 2:23 PM\n$6.00 CAD\nSign up: https://playriftbound.com/e
+DESCRIPTION:Nexus Nights\nEverything Games\, Langford\n21 of 23 spots left\
+ , checked Dec 5\, 1:51 AM\n$6.00 CAD\nSign up: https://playriftbound.com/e
  n-US/events/117714263375500960
 URL:https://playriftbound.com/en-US/events/117714263375500960
 CATEGORIES:Nexus Nights
@@ -173,7 +139,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st498648347771@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261206T190000Z
 DTEND:20261206T230000Z
 SUMMARY:Nexus Night
@@ -190,7 +156,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st041771667997@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261206T193000Z
 DTEND:20261206T223000Z
 SUMMARY:Nexus Night December WK1
@@ -207,13 +173,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117454314328231745@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261207T000000Z
 DTEND:20261207T030000Z
 SUMMARY:Skyhaven Sunday Nexus Night
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Nexus Nights\nSkyhaven Games\, Victoria\n24 of 24 spots left\, 
- checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
+ checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
  US/events/117454314328231745
 URL:https://playriftbound.com/en-US/events/117454314328231745
 CATEGORIES:Nexus Nights
@@ -222,13 +188,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117695629288220494@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261208T001500Z
 DTEND:20261208T031500Z
 SUMMARY:Nexus Night December wk2
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
-DESCRIPTION:Nexus Nights\nColossal Cards & Collectables\, Victoria\n14 of 1
- 4 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playri
+DESCRIPTION:Nexus Nights\nColossal Cards & Collectables\, Victoria\n13 of 1
+ 4 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playri
  ftbound.com/en-US/events/117695629288220494
 URL:https://playriftbound.com/en-US/events/117695629288220494
 CATEGORIES:Nexus Nights
@@ -237,7 +203,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st079765713611@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261208T013000Z
 DTEND:20261208T043000Z
 SUMMARY:Nexus Night
@@ -254,7 +220,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st472681259445@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261209T000000Z
 DTEND:20261209T030000Z
 SUMMARY:Riftbound Casual Nights
@@ -269,7 +235,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st610003611878@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261210T000000Z
 DTEND:20261210T040000Z
 SUMMARY:Riftbound Weekly Tournament
@@ -286,13 +252,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117712772821240876@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261210T010000Z
 DTEND:20261210T040000Z
 SUMMARY:Gauntlet Games Nexus Night
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Nexus Nights\nGauntlet Games\, Victoria\n16 of 16 spots left\, 
- checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
+ checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
  US/events/117712772821240876
 URL:https://playriftbound.com/en-US/events/117712772821240876
 CATEGORIES:Nexus Nights
@@ -301,13 +267,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117525496661669390@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261210T130000Z
 DTEND:20261210T160000Z
 SUMMARY:North Park Picture Framing and Collectables Open Play
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Open Play\nNorth Park Picture Framing and Collectables\, Victor
- ia\n28 of 28 spots left\, checked Dec 4\, 2:23 PM\nFree\nSign up: https://
+ ia\n28 of 28 spots left\, checked Dec 5\, 1:51 AM\nFree\nSign up: https://
  playriftbound.com/en-US/events/117525496661669390
 URL:https://playriftbound.com/en-US/events/117525496661669390
 CATEGORIES:Open Play
@@ -316,7 +282,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st087273049721@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261211T003000Z
 DTEND:20261211T033000Z
 SUMMARY:Nexus Night
@@ -333,7 +299,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st929051025233@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261211T003000Z
 DTEND:20261211T043000Z
 SUMMARY:Riftbound: Nexus Nights
@@ -350,13 +316,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117454331148898286@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Skyhaven Friday Learn to Play
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Learn-to-Play\nSkyhaven Games\, Victoria\n16 of 16 spots left\,
-  checked Dec 4\, 2:23 PM\nFree\nSign up: https://playriftbound.com/en-US/e
+  checked Dec 5\, 1:51 AM\nFree\nSign up: https://playriftbound.com/en-US/e
  vents/117454331148898286
 URL:https://playriftbound.com/en-US/events/117454331148898286
 CATEGORIES:Learn-to-Play
@@ -365,7 +331,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st672064834702@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261212T001500Z
 DTEND:20261212T031500Z
 SUMMARY:Nexus Night December WK2
@@ -382,7 +348,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st886510832961@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261212T180000Z
 DTEND:20261213T000000Z
 SUMMARY:Riftbound Draft Skirmish
@@ -399,13 +365,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117089949895350173@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261212T183000Z
 DTEND:20261212T213000Z
 SUMMARY:Radiance Summoner Skirmish II
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Summoner Skirmish\nElite4 Games\, Langford\n9 of 16 spots left\
- , checked Dec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound.com/
+ , checked Dec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound.com/
  en-US/events/117089949895350173
 URL:https://playriftbound.com/en-US/events/117089949895350173
 CATEGORIES:Summoner Skirmish
@@ -414,7 +380,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st881739914708@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261212T190000Z
 DTEND:20261213T010000Z
 SUMMARY:Riftbound Draft Skirmish 2
@@ -431,13 +397,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117525541553071992@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261212T190000Z
 DTEND:20261212T220000Z
 SUMMARY:North Park Picture Framing and Collectables Nexus Nights
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Nexus Nights\nNorth Park Picture Framing and Collectables\, Vic
- toria\n28 of 28 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: 
+ toria\n28 of 28 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: 
  https://playriftbound.com/en-US/events/117525541553071992
 URL:https://playriftbound.com/en-US/events/117525541553071992
 CATEGORIES:Nexus Nights
@@ -446,7 +412,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st738602872898@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261213T000000Z
 DTEND:20261213T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -463,7 +429,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st103228341096@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261213T013000Z
 DTEND:20261213T043000Z
 SUMMARY:Nexus Night
@@ -480,7 +446,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st298728647017@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261213T183000Z
 DTEND:20261213T213000Z
 SUMMARY:Sunday Morning Nexus 'Night'
@@ -495,14 +461,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117089949356892554@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261213T220000Z
 DTEND:20261214T010000Z
 SUMMARY:Radiance Summoner Skirmish II @ Colossal Cards & Collectables Court
  enay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Summoner Skirmish\nColossal Cards & Collectables\, Courtenay\n2
- 5 of 32 spots left\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https:/
+ 5 of 32 spots left\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https:/
  /playriftbound.com/en-US/events/117089949356892554
 URL:https://playriftbound.com/en-US/events/117089949356892554
 CATEGORIES:Summoner Skirmish
@@ -511,13 +477,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117454321388311216@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261214T000000Z
 DTEND:20261214T030000Z
 SUMMARY:Skyhaven Sunday Nexus Night
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Nexus Nights\nSkyhaven Games\, Victoria\n23 of 24 spots left\, 
- checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
+ checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
  US/events/117454321388311216
 URL:https://playriftbound.com/en-US/events/117454321388311216
 CATEGORIES:Nexus Nights
@@ -526,13 +492,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117695637561381240@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261215T001500Z
 DTEND:20261215T031500Z
 SUMMARY:Nexus Night December wk3
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Nexus Nights\nColossal Cards & Collectables\, Victoria\n14 of 1
- 4 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playri
+ 4 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playri
  ftbound.com/en-US/events/117695637561381240
 URL:https://playriftbound.com/en-US/events/117695637561381240
 CATEGORIES:Nexus Nights
@@ -541,7 +507,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st844937857636@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261216T000000Z
 DTEND:20261216T030000Z
 SUMMARY:Riftbound Casual Nights
@@ -556,7 +522,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st968570309494@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261217T000000Z
 DTEND:20261217T040000Z
 SUMMARY:Riftbound Weekly Tournament
@@ -573,7 +539,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st231188379979@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261217T010000Z
 DTEND:20261217T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -590,7 +556,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st299201330865@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261218T003000Z
 DTEND:20261218T033000Z
 SUMMARY:Nexus Night
@@ -607,7 +573,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st801223990252@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261218T003000Z
 DTEND:20261218T043000Z
 SUMMARY:Riftbound: Nexus Nights
@@ -624,13 +590,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117525498944171474@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261218T010000Z
 DTEND:20261218T040000Z
 SUMMARY:North Park Picture Framing and Collectables Open Play
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Open Play\nNorth Park Picture Framing and Collectables\, Victor
- ia\n28 of 28 spots left\, checked Dec 4\, 2:23 PM\nFree\nSign up: https://
+ ia\n28 of 28 spots left\, checked Dec 5\, 1:51 AM\nFree\nSign up: https://
  playriftbound.com/en-US/events/117525498944171474
 URL:https://playriftbound.com/en-US/events/117525498944171474
 CATEGORIES:Open Play
@@ -639,7 +605,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st750940330363@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T010000Z
 DTEND:20261219T040000Z
 SUMMARY:Nexus Night
@@ -656,7 +622,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st830928762503@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T180000Z
 DTEND:20261220T000000Z
 SUMMARY:Riftbound Draft Skirmish
@@ -673,7 +639,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st707507150191@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T190000Z
 DTEND:20261220T010000Z
 SUMMARY:Riftbound Draft Skirmish 2
@@ -690,14 +656,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117125756345638695@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:North Park Picture Framing and Collectables Radiance Summoner Skirm
  ish II
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Summoner Skirmish\nNorth Park Picture Framing and Collectables\
- , Victoria\n21 of 28 spots left\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSig
+ , Victoria\n21 of 28 spots left\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSig
  n up: https://playriftbound.com/en-US/events/117125756345638695
 URL:https://playriftbound.com/en-US/events/117125756345638695
 CATEGORIES:Summoner Skirmish
@@ -706,7 +672,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st267062670767@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:Nexus Cup
@@ -723,13 +689,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117089697560448344@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T220000Z
 DTEND:20261220T010000Z
 SUMMARY:Radiance Summoner Skirmish II
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Summoner Skirmish\nAJ's Games\, Campbell River\n16 of 16 spots 
- left\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https://playriftbound
+ left\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https://playriftbound
  .com/en-US/events/117089697560448344
 URL:https://playriftbound.com/en-US/events/117089697560448344
 CATEGORIES:Summoner Skirmish
@@ -738,7 +704,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st150174365196@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:Radiance Summoner Skirmish II
@@ -754,13 +720,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117124218815349026@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:RAD skirmish 2
 LOCATION:2220 Bowen Rd\, Nanaimo\, BC V9S 1H9\, Canada
 DESCRIPTION:Summoner Skirmish\nSports Card Alley\, Nanaimo\n4 of 16 spots l
- eft\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https://playriftbound.
+ eft\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https://playriftbound.
  com/en-US/events/117124218815349026
 URL:https://playriftbound.com/en-US/events/117124218815349026
 CATEGORIES:Summoner Skirmish
@@ -769,7 +735,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st764236295450@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261220T000000Z
 DTEND:20261220T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -786,13 +752,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117170913739919281@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261220T220000Z
 DTEND:20261221T010000Z
 SUMMARY:Colossal Cards Victoria Radiance Skirmish 2
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Summoner Skirmish\nColossal Cards & Collectables\, Victoria\n28
-  of 28 spots left\, checked Dec 4\, 2:23 PM\n$15.00 CAD\nSign up: https://
+  of 28 spots left\, checked Dec 5\, 1:51 AM\n$15.00 CAD\nSign up: https://
  playriftbound.com/en-US/events/117170913739919281
 URL:https://playriftbound.com/en-US/events/117170913739919281
 CATEGORIES:Summoner Skirmish
@@ -801,13 +767,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117454338043678755@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
 SUMMARY:Skyahven Sunday Nexus Night
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Nexus Nights\nSkyhaven Games\, Victoria\n24 of 24 spots left\, 
- checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
+ checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playriftbound.com/en-
  US/events/117454338043678755
 URL:https://playriftbound.com/en-US/events/117454338043678755
 CATEGORIES:Nexus Nights
@@ -816,13 +782,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117695644401214130@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261222T001500Z
 DTEND:20261222T031500Z
 SUMMARY:Nexus Night December Wk4
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Nexus Nights\nColossal Cards & Collectables\, Victoria\n14 of 1
- 4 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playri
+ 4 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playri
  ftbound.com/en-US/events/117695644401214130
 URL:https://playriftbound.com/en-US/events/117695644401214130
 CATEGORIES:Nexus Nights
@@ -831,7 +797,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st820011377186@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261223T000000Z
 DTEND:20261223T030000Z
 SUMMARY:Riftbound Casual Nights
@@ -846,7 +812,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st724803677769@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261224T000000Z
 DTEND:20261224T040000Z
 SUMMARY:Riftbound Weekly Tournament
@@ -863,7 +829,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st580637767935@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -880,7 +846,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st886660919480@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261224T200000Z
 DTEND:20261224T230000Z
 SUMMARY:Nexus Night
@@ -897,7 +863,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st684775549422@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261227T000000Z
 DTEND:20261227T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -914,13 +880,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117096961730592935@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261227T183000Z
 DTEND:20261227T213000Z
 SUMMARY:Radiance summoner skirmish
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Summoner Skirmish\nEverything Games\, Langford\n32 of 32 spots 
- left\, checked Dec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound
+ left\, checked Dec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound
  .com/en-US/events/117096961730592935
 URL:https://playriftbound.com/en-US/events/117096961730592935
 CATEGORIES:Summoner Skirmish
@@ -929,7 +895,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st205144795102@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261227T200000Z
 DTEND:20261227T230000Z
 SUMMARY:Radiance Skirmish #2
@@ -946,13 +912,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117695648918086433@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261229T001500Z
 DTEND:20261229T031500Z
 SUMMARY:Nexus Night December wk5
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Nexus Nights\nColossal Cards & Collectables\, Victoria\n14 of 1
- 4 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playri
+ 4 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playri
  ftbound.com/en-US/events/117695648918086433
 URL:https://playriftbound.com/en-US/events/117695648918086433
 CATEGORIES:Nexus Nights
@@ -961,7 +927,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st889348798199@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:Riftbound Casual Nights
@@ -976,7 +942,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st104193147946@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
 SUMMARY:Riftbound Tournament
@@ -993,13 +959,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117525501863027294@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:North Park Picture Framing and Collectables Open Play
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Open Play\nNorth Park Picture Framing and Collectables\, Victor
- ia\n28 of 28 spots left\, checked Dec 4\, 2:23 PM\nFree\nSign up: https://
+ ia\n28 of 28 spots left\, checked Dec 5\, 1:51 AM\nFree\nSign up: https://
  playriftbound.com/en-US/events/117525501863027294
 URL:https://playriftbound.com/en-US/events/117525501863027294
 CATEGORIES:Open Play
@@ -1008,13 +974,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117525547564623909@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 SUMMARY:North Park Picture Framing and Collectables Nexus Nights
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Open Play\nNorth Park Picture Framing and Collectables\, Victor
- ia\n28 of 28 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: htt
+ ia\n28 of 28 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: htt
  ps://playriftbound.com/en-US/events/117525547564623909
 URL:https://playriftbound.com/en-US/events/117525547564623909
 CATEGORIES:Open Play
@@ -1023,7 +989,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st136927922810@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270103T000000Z
 DTEND:20270103T040000Z
 SUMMARY:Riftbound Nexus Night
@@ -1040,13 +1006,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117695665021141517@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270105T001500Z
 DTEND:20270105T031500Z
 SUMMARY:Nexus Night January wk1
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Nexus Nights\nColossal Cards & Collectables\, Victoria\n14 of 1
- 4 spots left\, checked Dec 4\, 2:23 PM\n$5.00 CAD\nSign up: https://playri
+ 4 spots left\, checked Dec 5\, 1:51 AM\n$5.00 CAD\nSign up: https://playri
  ftbound.com/en-US/events/117695665021141517
 URL:https://playriftbound.com/en-US/events/117695665021141517
 CATEGORIES:Nexus Nights
@@ -1055,13 +1021,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117186764306510911@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270109T000000Z
 DTEND:20270109T030000Z
 SUMMARY:Skirmish 2 at The Fort
 LOCATION:250 Jubilee St\, Duncan\, BC V9L 1W8\, Canada
 DESCRIPTION:Summoner Skirmish\nThe Fort Game Cafe\, Duncan\n12 of 16 spots 
- left\, checked Dec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound
+ left\, checked Dec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound
  .com/en-US/events/117186764306510911
 URL:https://playriftbound.com/en-US/events/117186764306510911
 CATEGORIES:Summoner Skirmish
@@ -1070,13 +1036,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117129753104838820@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270109T180000Z
 DTEND:20270109T210000Z
 SUMMARY:Gauntlet Games Radiance Skirmish 2
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Summoner Skirmish\nGauntlet Games\, Victoria\n32 of 32 spots le
- ft\, checked Dec 4\, 2:23 PM\nFree\nSign up: https://playriftbound.com/en-
+ ft\, checked Dec 5\, 1:51 AM\nFree\nSign up: https://playriftbound.com/en-
  US/events/117129753104838820
 URL:https://playriftbound.com/en-US/events/117129753104838820
 CATEGORIES:Summoner Skirmish
@@ -1085,13 +1051,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117073792152834647@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270111T000000Z
 DTEND:20270111T030000Z
 SUMMARY:Radiance Skirmish #2
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Summoner Skirmish\nSkyhaven Games\, Victoria\n32 of 32 spots le
- ft\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https://playriftbound.c
+ ft\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https://playriftbound.c
  om/en-US/events/117073792152834647
 URL:https://playriftbound.com/en-US/events/117073792152834647
 CATEGORIES:Summoner Skirmish
@@ -1100,7 +1066,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st290745874101@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270112T001500Z
 DTEND:20270112T031500Z
 SUMMARY:Nexus Night January WK2
@@ -1117,7 +1083,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st375677634519@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270116T013000Z
 DTEND:20270116T043000Z
 SUMMARY:Nexus Night
@@ -1134,7 +1100,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st762076558020@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270119T001500Z
 DTEND:20270119T031500Z
 SUMMARY:Nexus Night January WK3
@@ -1151,7 +1117,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st291884928779@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270122T180000Z
 DTEND:20270122T210000Z
 SUMMARY:Pre-Rift: Radiance Day 1
@@ -1168,13 +1134,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520759300703415@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Legacy Pre-Rift #1
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Pre-Rift\nElite4 Games\, Langford\n9 of 18 spots left\, checked
-  Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/eve
+  Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/eve
  nts/117520759300703415
 URL:https://playriftbound.com/en-US/events/117520759300703415
 CATEGORIES:Pre-Rift
@@ -1183,13 +1149,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117565911904865167@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Legacy Pre-Rift
 LOCATION:250 Jubilee St\, Duncan\, BC V9L 1W8\, Canada
 DESCRIPTION:Pre-Rift\nThe Fort Game Cafe\, Duncan\n15 of 16 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-U
  S/events/117565911904865167
 URL:https://playriftbound.com/en-US/events/117565911904865167
 CATEGORIES:Pre-Rift
@@ -1198,13 +1164,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560253985210722@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Legacy Pre rift
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Pre-Rift\nAJ's Games\, Campbell River\n16 of 16 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbound.com/en-U
  S/events/117560253985210722
 URL:https://playriftbound.com/en-US/events/117560253985210722
 CATEGORIES:Pre-Rift
@@ -1213,13 +1179,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533557541460958@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Legacy Pre rift
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Pre-Rift\nEverything Games\, Langford\n20 of 24 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-U
  S/events/117533557541460958
 URL:https://playriftbound.com/en-US/events/117533557541460958
 CATEGORIES:Pre-Rift
@@ -1228,13 +1194,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520416780087041@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:North Park Picture Framing and Collectables Legacy Pre-Rift
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Pre-Rift\nNorth Park Picture Framing and Collectables\, Victori
- a\n14 of 16 spots left\, checked Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: htt
+ a\n14 of 16 spots left\, checked Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: htt
  ps://playriftbound.com/en-US/events/117520416780087041
 URL:https://playriftbound.com/en-US/events/117520416780087041
 CATEGORIES:Pre-Rift
@@ -1243,13 +1209,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521202345106581@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T170000Z
 DTEND:20270123T200000Z
 SUMMARY:Legacy Pre-Rift 1 @ The Card Corner
 LOCATION:5262 Argyle St\, Port Alberni\, BC V9Y 1T9\, Canada
 DESCRIPTION:Pre-Rift\nThe Card Corner & Games\, Port Alberni\n16 of 16 spot
- s left\, checked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftbou
+ s left\, checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbou
  nd.com/en-US/events/117521202345106581
 URL:https://playriftbound.com/en-US/events/117521202345106581
 CATEGORIES:Pre-Rift
@@ -1258,13 +1224,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117729041693297896@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T180000Z
 DTEND:20270123T210000Z
 SUMMARY:Legacy PreRift #2
 LOCATION:250 Jubilee St\, Duncan\, BC V9L 1W8\, Canada
 DESCRIPTION:Pre-Rift\nThe Fort Game Cafe\, Duncan\n15 of 16 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-U
  S/events/117729041693297896
 URL:https://playriftbound.com/en-US/events/117729041693297896
 CATEGORIES:Pre-Rift
@@ -1273,13 +1239,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520422370120807@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
 SUMMARY:North Park Picture Framing and Collectables Legacy Pre-Rift #2
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Pre-Rift\nNorth Park Picture Framing and Collectables\, Victori
- a\n26 of 32 spots left\, checked Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: htt
+ a\n26 of 32 spots left\, checked Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: htt
  ps://playriftbound.com/en-US/events/117520422370120807
 URL:https://playriftbound.com/en-US/events/117520422370120807
 CATEGORIES:Pre-Rift
@@ -1288,13 +1254,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560300397806244@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270123T210000Z
 DTEND:20270124T000000Z
 SUMMARY:Legacy Pre-Rift
 LOCATION:2220 Bowen Rd\, Nanaimo\, BC V9S 1H9\, Canada
 DESCRIPTION:Pre-Rift\nSports Card Alley\, Nanaimo\n10 of 16 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$50.00 CAD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$50.00 CAD\nSign up: https://playriftbound.com/en-U
  S/events/117560300397806244
 URL:https://playriftbound.com/en-US/events/117560300397806244
 CATEGORIES:Pre-Rift
@@ -1303,13 +1269,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560257911341412@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Legacy Pre Rift
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Pre-Rift\nAJ's Games\, Campbell River\n16 of 16 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbound.com/en-U
  S/events/117560257911341412
 URL:https://playriftbound.com/en-US/events/117560257911341412
 CATEGORIES:Pre-Rift
@@ -1318,14 +1284,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521153341296541@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Legacy Pre-Rift at Colossal Cards & Collectables Courtenay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Courtenay\nStarts at 
  the store's usual time\; PlayRiftbound shows 6:00 PM\n15 of 18 spots left\
- , checked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftbound.com/
+ , checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbound.com/
  en-US/events/117521153341296541
 URL:https://playriftbound.com/en-US/events/117521153341296541
 CATEGORIES:Pre-Rift
@@ -1334,13 +1300,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117584991387629475@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Gauntlet Games Legacy Pre-Rift 1
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Pre-Rift\nGauntlet Games\, Victoria\n32 of 32 spots left\, chec
- ked Dec 4\, 2:23 PM\nFree\nSign up: https://playriftbound.com/en-US/events
+ ked Dec 5\, 1:51 AM\nFree\nSign up: https://playriftbound.com/en-US/events
  /117584991387629475
 URL:https://playriftbound.com/en-US/events/117584991387629475
 CATEGORIES:Pre-Rift
@@ -1349,13 +1315,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521197970797899@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T170000Z
 DTEND:20270124T200000Z
 SUMMARY:Legacy Pre-Rift 2 @ The Card Corner
 LOCATION:5262 Argyle St\, Port Alberni\, BC V9Y 1T9\, Canada
 DESCRIPTION:Pre-Rift\nThe Card Corner & Games\, Port Alberni\n16 of 16 spot
- s left\, checked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftbou
+ s left\, checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbou
  nd.com/en-US/events/117521197970797899
 URL:https://playriftbound.com/en-US/events/117521197970797899
 CATEGORIES:Pre-Rift
@@ -1364,13 +1330,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520785658195785@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T173000Z
 DTEND:20270124T203000Z
 SUMMARY:Legacy Pre-Rift #2
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Pre-Rift\nElite4 Games\, Langford\n10 of 18 spots left\, checke
- d Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/ev
+ d Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/ev
  ents/117520785658195785
 URL:https://playriftbound.com/en-US/events/117520785658195785
 CATEGORIES:Pre-Rift
@@ -1379,7 +1345,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st390514119820@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T180000Z
 DTEND:20270124T210000Z
 SUMMARY:Pre-Rift: Radiance Day 3
@@ -1396,13 +1362,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533563518629686@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T183000Z
 DTEND:20270124T213000Z
 SUMMARY:Legacy Pre rift
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Pre-Rift\nEverything Games\, Langford\n28 of 32 spots left\, ch
- ecked Dec 4\, 2:23 PM\n$45.00 USD\nSign up: https://playriftbound.com/en-U
+ ecked Dec 5\, 1:51 AM\n$45.00 USD\nSign up: https://playriftbound.com/en-U
  S/events/117533563518629686
 URL:https://playriftbound.com/en-US/events/117533563518629686
 CATEGORIES:Pre-Rift
@@ -1411,13 +1377,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521159788400579@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T190000Z
 DTEND:20270124T220000Z
 SUMMARY:Legacy Pre-Rift At Colossal Cards & Collectables Courtenay
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Courtenay\n17 of 18 s
- pots left\, checked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playrift
+ pots left\, checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playrift
  bound.com/en-US/events/117521159788400579
 URL:https://playriftbound.com/en-US/events/117521159788400579
 CATEGORIES:Pre-Rift
@@ -1426,13 +1392,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520791840455365@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T210000Z
 DTEND:20270125T000000Z
 SUMMARY:Legacy Pre-Rift #3
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Pre-Rift\nElite4 Games\, Langford\n10 of 18 spots left\, checke
- d Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/ev
+ d Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/ev
  ents/117520791840455365
 URL:https://playriftbound.com/en-US/events/117520791840455365
 CATEGORIES:Pre-Rift
@@ -1441,13 +1407,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117555252771080573@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270124T233000Z
 DTEND:20270125T023000Z
 SUMMARY:Colossal Cards Vic Legacy Pre-Rift
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Pre-Rift\nColossal Cards & Collectables\, Victoria\n16 of 16 sp
- ots left\, checked Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftb
+ ots left\, checked Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftb
  ound.com/en-US/events/117555252771080573
 URL:https://playriftbound.com/en-US/events/117555252771080573
 CATEGORIES:Pre-Rift
@@ -1456,13 +1422,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520566570008520@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270125T000000Z
 DTEND:20270125T030000Z
 SUMMARY:Skyhaven Legacy Pre-Rift Sunday
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Pre-Rift\nSkyhaven Games\, Victoria\n32 of 32 spots left\, chec
- ked Dec 4\, 2:23 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US/
+ ked Dec 5\, 1:51 AM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US/
  events/117520566570008520
 URL:https://playriftbound.com/en-US/events/117520566570008520
 CATEGORIES:Pre-Rift
@@ -1471,7 +1437,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st436093544893@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270125T180000Z
 DTEND:20270125T210000Z
 SUMMARY:Pre-Rift: Radiance Day 4
@@ -1488,13 +1454,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520575246477805@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270125T200000Z
 DTEND:20270125T230000Z
 SUMMARY:Skyhaven Legacy Pre-Rift Monday Afternoon
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Pre-Rift\nSkyhaven Games\, Victoria\n24 of 24 spots left\, chec
- ked Dec 4\, 2:23 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US/
+ ked Dec 5\, 1:51 AM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US/
  events/117520575246477805
 URL:https://playriftbound.com/en-US/events/117520575246477805
 CATEGORIES:Pre-Rift
@@ -1503,13 +1469,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520569907363874@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270126T000000Z
 DTEND:20270126T030000Z
 SUMMARY:Skyhaven Legacy Pre-Rift Monday Evening
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Pre-Rift\nSkyhaven Games\, Victoria\n32 of 32 spots left\, chec
- ked Dec 4\, 2:23 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US/
+ ked Dec 5\, 1:51 AM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US/
  events/117520569907363874
 URL:https://playriftbound.com/en-US/events/117520569907363874
 CATEGORIES:Pre-Rift
@@ -1518,13 +1484,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117584996490151342@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270128T010000Z
 DTEND:20270128T040000Z
 SUMMARY:Gauntlet Games Legacy Pre-Rift 2
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Pre-Rift\nGauntlet Games\, Victoria\n28 of 28 spots left\, chec
- ked Dec 4\, 2:23 PM\nFree\nSign up: https://playriftbound.com/en-US/events
+ ked Dec 5\, 1:51 AM\nFree\nSign up: https://playriftbound.com/en-US/events
  /117584996490151342
 URL:https://playriftbound.com/en-US/events/117584996490151342
 CATEGORIES:Pre-Rift
@@ -1533,13 +1499,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520663905990517@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
 SUMMARY:North Park Picture Framing and Collectables Legacy Pre-Rift #3
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Pre-Rift\nNorth Park Picture Framing and Collectables\, Victori
- a\n22 of 24 spots left\, checked Dec 4\, 2:23 PM\n$45.00 CAD\nSign up: htt
+ a\n22 of 24 spots left\, checked Dec 5\, 1:51 AM\n$45.00 CAD\nSign up: htt
  ps://playriftbound.com/en-US/events/117520663905990517
 URL:https://playriftbound.com/en-US/events/117520663905990517
 CATEGORIES:Pre-Rift
@@ -1548,7 +1514,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st337960264798@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270130T013000Z
 DTEND:20270130T043000Z
 SUMMARY:Nexus Night
@@ -1565,13 +1531,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117521173340655612@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:Legacy Nexus Cup 2v2 At Colossal Cards & Collectables
 LOCATION:444 Lerwick Rd Unit 405\, Courtenay\, BC V9N 0A9\, Canada
 DESCRIPTION:Event\nColossal Cards & Collectables\, Courtenay\n32 of 32 spot
- s left\, checked Dec 4\, 2:23 PM\n$15.00 CAD\nSign up: https://playriftbou
+ s left\, checked Dec 5\, 1:51 AM\n$15.00 CAD\nSign up: https://playriftbou
  nd.com/en-US/events/117521173340655612
 URL:https://playriftbound.com/en-US/events/117521173340655612
 CATEGORIES:Event
@@ -1580,13 +1546,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117566145685561435@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270207T003000Z
 DTEND:20270207T033000Z
 SUMMARY:Legacy Nexus Cup
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Event\nAJ's Games\, Campbell River\n16 of 16 spots left\, check
- ed Dec 4\, 2:23 PM\nFree\nSign up: https://playriftbound.com/en-US/events/
+ ed Dec 5\, 1:51 AM\nFree\nSign up: https://playriftbound.com/en-US/events/
  117566145685561435
 URL:https://playriftbound.com/en-US/events/117566145685561435
 CATEGORIES:Event
@@ -1595,7 +1561,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st705130826715@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270213T013000Z
 DTEND:20270213T043000Z
 SUMMARY:Nexus Night
@@ -1612,13 +1578,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560152232916078@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270213T173000Z
 DTEND:20270213T203000Z
 SUMMARY:Legacy Nexus Cup
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Event\nElite4 Games\, Langford\n16 of 16 spots left\, checked D
- ec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/event
+ ec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/event
  s/117560152232916078
 URL:https://playriftbound.com/en-US/events/117560152232916078
 CATEGORIES:Event
@@ -1627,7 +1593,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st289979753396@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270213T180000Z
 DTEND:20270213T210000Z
 SUMMARY:Gauntlet Games Radiance Skirmish 3
@@ -1644,13 +1610,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560491405578463@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270213T210000Z
 DTEND:20270214T000000Z
 SUMMARY:Legacy Nexus Cup
 LOCATION:2220 Bowen Rd\, Nanaimo\, BC V9S 1H9\, Canada
 DESCRIPTION:Event\nSports Card Alley\, Nanaimo\n11 of 16 spots left\, check
- ed Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https://playriftbound.com/en-US/e
+ ed Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https://playriftbound.com/en-US/e
  vents/117560491405578463
 URL:https://playriftbound.com/en-US/events/117560491405578463
 CATEGORIES:Event
@@ -1659,7 +1625,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st301125970181@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270215T000000Z
 DTEND:20270215T030000Z
 SUMMARY:Radiance Skirmish #3
@@ -1676,13 +1642,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117572568010742053@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270221T200000Z
 DTEND:20270221T230000Z
 SUMMARY:CCV Legacy Nexus Cup
 LOCATION:515 Chatham St #101\, Victoria\, BC V8T 1E1\, Canada
 DESCRIPTION:Event\nColossal Cards & Collectables\, Victoria\n16 of 16 spots
-  left\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https://playriftboun
+  left\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https://playriftboun
  d.com/en-US/events/117572568010742053
 URL:https://playriftbound.com/en-US/events/117572568010742053
 CATEGORIES:Event
@@ -1691,7 +1657,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st752531382425@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270227T013000Z
 DTEND:20270227T043000Z
 SUMMARY:Nexus Night
@@ -1708,13 +1674,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117588153864541188@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270227T180000Z
 DTEND:20270227T210000Z
 SUMMARY:Gauntlet Games Legacy Nexus Cup
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Event\nGauntlet Games\, Victoria\n32 of 32 spots left\, checked
-  Dec 4\, 2:23 PM\n$15.00 CAD\nSign up: https://playriftbound.com/en-US/eve
+  Dec 5\, 1:51 AM\n$15.00 CAD\nSign up: https://playriftbound.com/en-US/eve
  nts/117588153864541188
 URL:https://playriftbound.com/en-US/events/117588153864541188
 CATEGORIES:Event
@@ -1723,13 +1689,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520594838845121@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270301T000000Z
 DTEND:20270301T030000Z
 SUMMARY:Skyhaven Legacy Nexus Cup
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Event\nSkyhaven Games\, Victoria\n32 of 32 spots left\, checked
-  Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https://playriftbound.com/en-US/eve
+  Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https://playriftbound.com/en-US/eve
  nts/117520594838845121
 URL:https://playriftbound.com/en-US/events/117520594838845121
 CATEGORIES:Event
@@ -1738,13 +1704,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533572584004975@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270307T183000Z
 DTEND:20270307T213000Z
 SUMMARY:Legacy Nexus cup
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Event\nEverything Games\, Langford\n30 of 32 spots left\, check
- ed Dec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/e
+ ed Dec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/e
  vents/117533572584004975
 URL:https://playriftbound.com/en-US/events/117533572584004975
 CATEGORIES:Event
@@ -1753,7 +1719,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st683318392762@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270313T013000Z
 DTEND:20270313T043000Z
 SUMMARY:Nexus Night
@@ -1770,7 +1736,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st935011592338@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270313T180000Z
 DTEND:20270313T210000Z
 SUMMARY:Gauntlet Games Radiance Skirmish 4
@@ -1787,13 +1753,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117577631626909304@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270313T190000Z
 DTEND:20270313T220000Z
 SUMMARY:North Park Picture Framing and Collectables Legacy Nexus Cup
 LOCATION:1046 Mason St #4\, Victoria\, BC V8T 1A3\, Canada
 DESCRIPTION:Event\nNorth Park Picture Framing and Collectables\, Victoria\n
- 28 of 28 spots left\, checked Dec 4\, 2:23 PM\n$10.00 CAD\nSign up: https:
+ 28 of 28 spots left\, checked Dec 5\, 1:51 AM\n$10.00 CAD\nSign up: https:
  //playriftbound.com/en-US/events/117577631626909304
 URL:https://playriftbound.com/en-US/events/117577631626909304
 CATEGORIES:Event
@@ -1802,7 +1768,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st354880202937@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270315T000000Z
 DTEND:20270315T030000Z
 SUMMARY:Radiance Skirmish #4
@@ -1819,7 +1785,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st070830324285@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270316T001500Z
 DTEND:20270316T031500Z
 SUMMARY:Nexus Night March WK3
@@ -1836,7 +1802,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st895285341334@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270320T001500Z
 DTEND:20270320T031500Z
 SUMMARY:Nexus Night March WK3
@@ -1853,13 +1819,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117599543095444225@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270320T180000Z
 DTEND:20270320T210000Z
 SUMMARY:Legacy Nexus Cup Draft
 LOCATION:250 Jubilee St\, Duncan\, BC V9L 1W8\, Canada
 DESCRIPTION:Event\nThe Fort Game Cafe\, Duncan\n15 of 16 spots left\, check
- ed Dec 4\, 2:23 PM\n$40.00 CAD\nSign up: https://playriftbound.com/en-US/e
+ ed Dec 5\, 1:51 AM\n$40.00 CAD\nSign up: https://playriftbound.com/en-US/e
  vents/117599543095444225
 URL:https://playriftbound.com/en-US/events/117599543095444225
 CATEGORIES:Event
@@ -1868,7 +1834,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st002904661625@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270320T193000Z
 DTEND:20270320T223000Z
 SUMMARY:Nexus Night March WK3
@@ -1885,7 +1851,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st107899945063@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270321T193000Z
 DTEND:20270321T223000Z
 SUMMARY:Nexus Night March WK3
@@ -1902,7 +1868,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st951649284165@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270323T001500Z
 DTEND:20270323T031500Z
 SUMMARY:Nexus Night March WK4
@@ -1919,7 +1885,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st817979788962@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270327T013000Z
 DTEND:20270327T043000Z
 SUMMARY:Nexus Night
@@ -1936,13 +1902,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117588162386359218@van-isle-riftbound
-DTSTAMP:20261204T212340Z
+DTSTAMP:20261205T085117Z
 DTSTART:20270327T180000Z
 DTEND:20270327T210000Z
 SUMMARY:Gauntlet Games Legacy Challenge Series
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Event\nGauntlet Games\, Victoria\n32 of 32 spots left\, checked
-  Dec 4\, 2:23 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/eve
+  Dec 5\, 1:51 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/eve
  nts/117588162386359218
 URL:https://playriftbound.com/en-US/events/117588162386359218
 CATEGORIES:Event

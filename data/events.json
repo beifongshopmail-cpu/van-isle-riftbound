@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T21:23:40.104Z",
- "generated_local": "2026-12-04T14:23:40-07:00",
- "window_start": "2026-12-04T07:00:00.000Z",
+ "generated_at": "2026-12-05T08:51:17.673Z",
+ "generated_local": "2026-12-05T01:51:17-07:00",
+ "window_start": "2026-12-05T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
@@ -160,13 +160,9 @@
  ],
  "totals": {
   "fetched": 62,
-  "unique": 122,
-  "prev_unique": 119,
+  "unique": 120,
+  "prev_unique": 122,
   "recent": [
-   {
-    "d": "2026-11-21",
-    "n": 67
-   },
    {
     "d": "2026-11-22",
     "n": 63
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-04",
     "n": 122
+   },
+   {
+    "d": "2026-12-05",
+    "n": 120
    }
   ]
  },
@@ -235,65 +235,11 @@
  "store_posts": {
   "run": "2026-12-04",
   "listed": 125,
-  "added": 60,
+  "added": 58,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st937388459128",
-   "name": "Nexus Night December WK1",
-   "type": "other",
-   "start": "2026-12-04T17:15:00-07:00",
-   "end": null,
-   "day": "2026-12-04",
-   "time": "5:15 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4371&lng=-123.3597",
-   "conf": "2026-12-04",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "st051029214640",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-04T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-04",
-   "time": "6:30 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4371&lng=-123.3597",
-   "conf": "2026-12-04",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "st206795776810",
    "name": "Riftbound Draft Skirmish",
@@ -361,7 +307,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 0,
+   "reg": 1,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -386,7 +332,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 15,
+   "reg": 13,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -492,7 +438,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 23,
-   "reg": 1,
+   "reg": 2,
    "cents": 600,
    "currency": "CAD",
    "updated": null,
@@ -596,7 +542,7 @@
    "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
    "region": "victoria",
    "cap": 14,
-   "reg": 0,
+   "reg": 1,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
