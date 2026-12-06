@@ -3,6 +3,30 @@
  "days": 30,
  "events": [
   {
+   "id": "rb117185651823198962",
+   "name": "Skirmish at The Fort",
+   "type": "skirmish",
+   "start": "2026-12-05T12:00:00-07:00",
+   "day": "2026-12-05",
+   "venue": "The Fort Game Cafe",
+   "city": "Duncan",
+   "store": "Fort Game Cafe",
+   "region": "island",
+   "sid": "01a02b42-28ed-7be5-a65a-49431ed2f88f"
+  },
+  {
+   "id": "rb117525536241111948",
+   "name": "North Park Picture Framing and Collectables Nexus Nights",
+   "type": "open",
+   "start": "2026-12-05T12:00:00-07:00",
+   "day": "2026-12-05",
+   "venue": "North Park Picture Framing and Collectables",
+   "city": "Victoria",
+   "store": "North Park Framing",
+   "region": "victoria",
+   "sid": 18437
+  },
+  {
    "id": "rb117525494149950795",
    "name": "North Park Picture Framing and Collectables Open Play",
    "type": "open",
@@ -488,17 +512,6 @@
    "store": "Elite4",
    "region": "victoria",
    "sid": "019fb060-927e-7709-b9cb-32c53ec8c895"
-  },
-  {
-   "id": "rb117525460412948679",
-   "name": "North Park Picture Framing and Collectables Open Play",
-   "type": "open",
-   "start": "2026-11-05T19:00:00-07:00",
-   "day": "2026-11-05",
-   "venue": "North Park Picture Framing and Collectables",
-   "store": "North Park Framing",
-   "region": "victoria",
-   "sid": 18437
   }
  ]
 }
