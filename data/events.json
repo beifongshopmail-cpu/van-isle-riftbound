@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-06T21:07:23.977Z",
- "generated_local": "2026-12-06T14:07:23-07:00",
- "window_start": "2026-12-06T07:00:00.000Z",
+ "generated_at": "2026-12-07T09:32:03.975Z",
+ "generated_local": "2026-12-07T02:32:03-07:00",
+ "window_start": "2026-12-07T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 43,
-   "added": 43
+   "returned": 41,
+   "added": 41
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 60,
-  "unique": 113,
+  "fetched": 58,
+  "unique": 109,
   "prev_unique": 113,
   "recent": [
-   {
-    "d": "2026-11-23",
-    "n": 61
-   },
    {
     "d": "2026-11-24",
     "n": 61
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-06",
     "n": 113
+   },
+   {
+    "d": "2026-12-07",
+    "n": 109
    }
   ]
  },
@@ -235,115 +235,11 @@
  "store_posts": {
   "run": "2026-12-06",
   "listed": 116,
-  "added": 53,
+  "added": 51,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117714263375500960",
-   "name": "sunday morning Nexus \"Night\"",
-   "type": "nexus",
-   "start": "2026-12-06T11:30:00-07:00",
-   "end": null,
-   "day": "2026-12-06",
-   "time": "11:30 AM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
-   "region": "victoria",
-   "cap": 23,
-   "reg": 3,
-   "cents": 600,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 16866,
-   "store": "Everything Games",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "st498648347771",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-06T12:00:00-07:00",
-   "end": "2026-12-06T16:00:00-07:00",
-   "day": "2026-12-06",
-   "time": "12:00 PM",
-   "venue": "North Park Picture Framing and Collectables",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 18437,
-   "store": "North Park Framing",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4371&lng=-123.3597",
-   "conf": "2026-12-06",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "st041771667997",
-   "name": "Nexus Night December WK1",
-   "type": "other",
-   "start": "2026-12-06T12:30:00-07:00",
-   "end": null,
-   "day": "2026-12-06",
-   "time": "12:30 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4371&lng=-123.3597",
-   "conf": "2026-12-06",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "rb117454314328231745",
-   "name": "Skyhaven Sunday Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-06T17:00:00-07:00",
-   "end": null,
-   "day": "2026-12-06",
-   "time": "5:00 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
-   "region": "victoria",
-   "cap": 24,
-   "reg": 2,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "rb117695629288220494",
    "name": "Nexus Night December wk2",
@@ -357,7 +253,7 @@
    "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
    "region": "victoria",
    "cap": 14,
-   "reg": 1,
+   "reg": 2,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
