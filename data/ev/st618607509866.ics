@@ -4,18 +4,18 @@ PRODID:-//van-isle-riftbound//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:st104193147946@van-isle-riftbound
+UID:st618607509866@van-isle-riftbound
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=America/Vancouver:20261230T180000
 DTEND;TZID=America/Vancouver:20261230T210000
-SUMMARY:Riftbound Tournament
+SUMMARY:Riftbound League - Legends Tournament
 LOCATION:Gauntlet Games
 DESCRIPTION:Event\nGauntlet Games\, Victoria\nFrom the store's own post\, n
  ot on PlayRiftbound. Check with the store before you go.\nThe post: https:
- //www.facebook.com/photo/?fbid=1958186068922272&set=pb.100041926944384.-22
- 07520000
-URL:https://www.facebook.com/photo/?fbid=1958186068922272&set=pb.1000419269
- 44384.-2207520000
+ //www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7jqYRv545cy
+ QyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl
+URL:https://www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7j
+ qYRv545cyQyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl
 CATEGORIES:Event
 STATUS:CONFIRMED
 TRANSP:OPAQUE

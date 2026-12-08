@@ -504,17 +504,6 @@
    "store": "Skyhaven",
    "region": "victoria",
    "sid": 4294
-  },
-  {
-   "id": "rb117568101204024672",
-   "name": "sunday morning Nexus \"night\"",
-   "type": "nexus",
-   "start": "2026-11-08T11:30:00-07:00",
-   "day": "2026-11-08",
-   "venue": "Everything Games",
-   "store": "Everything Games",
-   "region": "victoria",
-   "sid": 16866
   }
  ]
 }

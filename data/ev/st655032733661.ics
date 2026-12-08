@@ -4,18 +4,16 @@ PRODID:-//van-isle-riftbound//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:st299201330865@van-isle-riftbound
+UID:st655032733661@van-isle-riftbound
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=America/Vancouver:20261217T173000
-DTEND;TZID=America/Vancouver:20261217T203000
-SUMMARY:Nexus Night
+DTSTART;TZID=America/Vancouver:20261213T123000
+DTEND;TZID=America/Vancouver:20261213T180000
+SUMMARY:Riftbound Sunday
 LOCATION:Everything Games
 DESCRIPTION:Event\nEverything Games\, Langford\nFrom the store's own post\,
   not on PlayRiftbound. Check with the store before you go.\nThe post: http
- s://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4371&
- lng=-123.3597
-URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
- 8.4371&lng=-123.3597
+ s://www.everythinggames.ca/pages/copy-of-advanced-search
+URL:https://www.everythinggames.ca/pages/copy-of-advanced-search
 CATEGORIES:Event
 STATUS:CONFIRMED
 TRANSP:OPAQUE
