@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-08T02:49:16.790Z",
- "generated_local": "2026-12-07T19:49:16-07:00",
- "window_start": "2026-12-07T07:00:00.000Z",
+ "generated_at": "2026-12-08T11:41:50.486Z",
+ "generated_local": "2026-12-08T04:41:50-07:00",
+ "window_start": "2026-12-08T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 41,
-   "added": 41
+   "returned": 40,
+   "added": 40
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 58,
-  "unique": 109,
+  "fetched": 57,
+  "unique": 107,
   "prev_unique": 109,
   "recent": [
-   {
-    "d": "2026-11-24",
-    "n": 61
-   },
    {
     "d": "2026-11-25",
     "n": 61
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-07",
     "n": 109
+   },
+   {
+    "d": "2026-12-08",
+    "n": 107
    }
   ]
  },
@@ -235,63 +235,11 @@
  "store_posts": {
   "run": "2026-12-07",
   "listed": 112,
-  "added": 51,
+  "added": 50,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117695629288220494",
-   "name": "Nexus Night December wk2",
-   "type": "nexus",
-   "start": "2026-12-07T17:15:00-07:00",
-   "end": null,
-   "day": "2026-12-07",
-   "time": "5:15 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
-   "region": "victoria",
-   "cap": 14,
-   "reg": 4,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "st079765713611",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-07T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-07",
-   "time": "6:30 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4371&lng=-123.3597",
-   "conf": "2026-12-07",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "st472681259445",
    "name": "Riftbound Casual Nights",
@@ -359,7 +307,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 0,
+   "reg": 1,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -542,7 +490,7 @@
    "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 8,
+   "reg": 9,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -1823,7 +1771,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 1,
+   "reg": 2,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,

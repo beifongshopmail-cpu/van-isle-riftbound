@@ -3,6 +3,18 @@
  "days": 30,
  "events": [
   {
+   "id": "rb117695629288220494",
+   "name": "Nexus Night December wk2",
+   "type": "nexus",
+   "start": "2026-12-07T17:15:00-07:00",
+   "day": "2026-12-07",
+   "venue": "Colossal Cards & Collectables",
+   "city": "Victoria",
+   "store": "Colossal Victoria",
+   "region": "victoria",
+   "sid": 15103
+  },
+  {
    "id": "rb117454314328231745",
    "name": "Skyhaven Sunday Nexus Night",
    "type": "nexus",
