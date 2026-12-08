@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Riot's own posts. Their text and Riot's articles are Riot's, word for word; sum is RAVI's summary (sumBy claude: written by Claude; first: Riot's first sentence). kind local: a local store's post, RAVI's summary only, never the store's words; hold: read and left out.",
  "items": [
+  {
+   "id": "fb:https://facebook.com/playriftbound/posts/pfbid0ffy6ebLSntxa4hD7wtAqkh2b9hiSvviyzKbR5hfUuyiYEHmxi2wuuMo4WMPh4ttUl",
+   "kind": "announcement",
+   "url": "https://facebook.com/playriftbound/posts/pfbid0ffy6ebLSntxa4hD7wtAqkh2b9hiSvviyzKbR5hfUuyiYEHmxi2wuuMo4WMPh4ttUl",
+   "posted": "2026-12-08",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "Getting some mixes ready for ya. Just 3 DAYS until #ConvergenceFest",
+   "via": [
+    "muse"
+   ],
+   "title": "ConvergenceFest is three days away",
+   "sum": "Riot Games says ConvergenceFest is three days away and that it is getting some mixes ready for players.",
+   "sumBy": "claude",
+   "dates": [
+    {
+     "what": "event",
+     "label": "ConvergenceFest",
+     "from": "2026-12-11"
+    }
+   ],
+   "sumKey": "d3eea7bcd2cc29a8"
+  },
   {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid02ui8NZ2M2WwVowo4F9AXvnDsEMvCp3V8Ej8KaGtLzt6bpq9AV1vz8NpG6mwmpVy7gl",
    "kind": "announcement",
@@ -24,6 +47,20 @@
     }
    ],
    "sumKey": "8ce59473fae373fd"
+  },
+  {
+   "id": "fb:https://facebook.com/RottysCreations/posts/pfbid0YJ5jPJeMbwAZSopYjLhzLBJcuHLocmm4vNFgkuvcFVdjpAjUDYLP67T8HvBk2USWl",
+   "kind": "local",
+   "tier": "local",
+   "url": "https://facebook.com/RottysCreations/posts/pfbid0YJ5jPJeMbwAZSopYjLhzLBJcuHLocmm4vNFgkuvcFVdjpAjUDYLP67T8HvBk2USWl",
+   "posted": "2026-12-06",
+   "source": "Rotty's Creations",
+   "credit": "Rotty's Creations, on Facebook",
+   "via": [
+    "muse"
+   ],
+   "hold": "skip",
+   "sumKey": "9be14f466e04d804"
   },
   {
    "id": "fb:https://facebook.com/everythinggames.ca/posts/pfbid02MCqGKu5SPmGMvQjKu6vRhwhDEfCJC65HnhV2kP99DvrqHw7qbeULJKuQNTLVsLC3l",
