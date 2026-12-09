@@ -9,21 +9,4 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
  event's own page.
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:st137002240108@van-isle-riftbound
-DTSTAMP:20261208T235647Z
-DTSTART:20261209T010000Z
-DTEND:20261209T030000Z
-SUMMARY:Riftbound
-LOCATION:Rotty's Creations
-DESCRIPTION:Open Play\nRotty's Creations\, Victoria\nFrom the store's own p
- ost\, not on PlayRiftbound. Check with the store before you go.\nThe post:
-  https://www.facebook.com/RottysCreations/posts/pfbid0YJ5jPJeMbwAZSopYjLhz
- LBJcuHLocmm4vNFgkuvcFVdjpAjUDYLP67T8HvBk2USWl
-URL:https://www.facebook.com/RottysCreations/posts/pfbid0YJ5jPJeMbwAZSopYjL
- hzLBJcuHLocmm4vNFgkuvcFVdjpAjUDYLP67T8HvBk2USWl
-CATEGORIES:Open Play
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
 END:VCALENDAR

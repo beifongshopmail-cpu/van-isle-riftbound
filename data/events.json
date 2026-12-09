@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T23:56:47.530Z",
- "generated_local": "2026-12-08T16:56:47-07:00",
- "window_start": "2026-12-08T07:00:00.000Z",
+ "generated_at": "2026-12-09T12:24:42.314Z",
+ "generated_local": "2026-12-09T05:24:42-07:00",
+ "window_start": "2026-12-09T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
@@ -160,13 +160,9 @@
  ],
  "totals": {
   "fetched": 57,
-  "unique": 67,
-  "prev_unique": 107,
+  "unique": 66,
+  "prev_unique": 67,
   "recent": [
-   {
-    "d": "2026-11-25",
-    "n": 61
-   },
    {
     "d": "2026-11-26",
     "n": 60
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-08",
     "n": 107
+   },
+   {
+    "d": "2026-12-09",
+    "n": 66
    }
   ]
  },
@@ -235,38 +235,11 @@
  "store_posts": {
   "run": "2026-12-08",
   "listed": 42,
-  "added": 10,
+  "added": 9,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st137002240108",
-   "name": "Riftbound",
-   "type": "open",
-   "start": "2026-12-08T18:00:00-07:00",
-   "end": "2026-12-08T20:00:00-07:00",
-   "day": "2026-12-08",
-   "time": "6:00 PM",
-   "venue": "Rotty's Creations",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": "st-rottys-creations-victoria",
-   "store": "Rotty's",
-   "src": "store",
-   "url": "https://www.facebook.com/RottysCreations/posts/pfbid0YJ5jPJeMbwAZSopYjLhzLBJcuHLocmm4vNFgkuvcFVdjpAjUDYLP67T8HvBk2USWl",
-   "conf": "2026-12-08",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "rb117712772821240876",
    "name": "Gauntlet Games Nexus Night",
@@ -280,7 +253,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 1,
+   "reg": 3,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
