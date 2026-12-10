@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T03:58:02.887Z",
- "generated_local": "2026-12-09T20:58:02-07:00",
- "window_start": "2026-12-09T07:00:00.000Z",
+ "generated_at": "2026-12-10T15:07:07.186Z",
+ "generated_local": "2026-12-10T08:07:07-07:00",
+ "window_start": "2026-12-10T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 41,
-   "added": 41
+   "returned": 40,
+   "added": 40
   },
   {
    "name": "Sidney",
@@ -35,8 +35,8 @@
    "name": "Nanaimo",
    "region": "island",
    "source": "playriftbound",
-   "returned": 4,
-   "added": 4
+   "returned": 3,
+   "added": 3
   },
   {
    "name": "Parksville",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 59,
-  "unique": 67,
-  "prev_unique": 66,
+  "fetched": 57,
+  "unique": 65,
+  "prev_unique": 67,
   "recent": [
-   {
-    "d": "2026-11-26",
-    "n": 60
-   },
    {
     "d": "2026-11-27",
     "n": 66
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-09",
     "n": 67
+   },
+   {
+    "d": "2026-12-10",
+    "n": 65
    }
   ]
  },
@@ -240,56 +240,6 @@
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117712772821240876",
-   "name": "Gauntlet Games Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-09T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-09",
-   "time": "6:00 PM",
-   "venue": "Gauntlet Games",
-   "city": "Victoria",
-   "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
-   "region": "victoria",
-   "cap": 16,
-   "reg": 8,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 2069,
-   "store": "Gauntlet",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "rb117757569021823099",
-   "name": "weekly Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-09T19:00:00-07:00",
-   "end": null,
-   "day": "2026-12-09",
-   "time": "7:00 PM",
-   "venue": "Sports Card Alley",
-   "city": "Nanaimo",
-   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
-   "region": "island",
-   "cap": 16,
-   "reg": 7,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
-   "store": "Sports Card Alley",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "rb117525496661669390",
    "name": "North Park Picture Framing and Collectables Open Play",
@@ -609,7 +559,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 8,
+   "reg": 9,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
@@ -736,7 +686,7 @@
    "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 0,
+   "reg": 1,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
