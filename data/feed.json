@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Riot's own posts. Their text and Riot's articles are Riot's, word for word; sum is RAVI's summary (sumBy claude: written by Claude; first: Riot's first sentence). kind local: a local store's post, RAVI's summary only, never the store's words; hold: read and left out.",
  "items": [
+  {
+   "id": "fb:https://x.com/playriftbound/status/2130980912816939456",
+   "kind": "announcement",
+   "url": "https://x.com/playriftbound/status/2130980912816939456",
+   "posted": "2026-12-10",
+   "source": "Riftbound",
+   "credit": "Riot, on X",
+   "text": "Final checks, everyone! Hair ✅ Fit ✅ Mic ✅ #ConvergenceFest kicks off tomorrow!",
+   "via": [
+    "muse"
+   ],
+   "title": "ConvergenceFest Kicks Off Tomorrow",
+   "sum": "ConvergenceFest begins tomorrow, December 11, 2026. The post does not give an end date.",
+   "sumBy": "claude",
+   "dates": [
+    {
+     "what": "event",
+     "label": "ConvergenceFest begins",
+     "from": "2026-12-11"
+    }
+   ],
+   "sumKey": "d5162bce43a306e8"
+  },
   {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid0WQSHMXow31cGk78996iV5Uds5uijvGerVBBvtyURKMQa1QUfShbuHf2Ar1EbmaUGl",
    "kind": "announcement",
@@ -27,6 +50,38 @@
     }
    ],
    "sumKey": "701a5ea7e679dd59"
+  },
+  {
+   "id": "fb:https://x.com/riftboundop/status/2130837589339083182",
+   "kind": "announcement",
+   "url": "https://x.com/riftboundop/status/2130837589339083182",
+   "posted": "2026-12-09",
+   "source": "Riftbound Organized Play",
+   "credit": "Riot, on X",
+   "text": "Attention players attending #ConvergenceFest! 🚨 Purchased side events should now appear under your “my events” tab in your playriftbound.com/events account. If the event is not there, fill out the form in the comments or head to the tournament ops booth when the venue opens.",
+   "via": [
+    "muse"
+   ],
+   "title": "Purchased ConvergenceFest side events may need checking",
+   "sum": "Players attending ConvergenceFest should find purchased side events under the My events tab in their playriftbound.com account. If an event is missing, use the form in the comments or visit the tournament ops booth when the venue opens.",
+   "sumBy": "claude",
+   "sumKey": "a367216e79f4225c"
+  },
+  {
+   "id": "fb:https://x.com/riftboundop/status/2130841351423947017",
+   "kind": "announcement",
+   "url": "https://x.com/riftboundop/status/2130841351423947017",
+   "posted": "2026-12-09",
+   "source": "Riftbound Organized Play",
+   "credit": "Riot, on X",
+   "text": "If the event is not there, please fill out this form (docs.google.com/forms/d/e/1FAI…) or head to the RB tournament operations booth once the venue opens for assistance.",
+   "via": [
+    "muse"
+   ],
+   "title": "Missing Riftbound event? Use the form or booth",
+   "sum": "Players whose event is missing from the listing can fill out a Google Form or visit the RB tournament operations booth once the venue opens.",
+   "sumBy": "claude",
+   "sumKey": "78262f09b3c35c02"
   },
   {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid0bxc5kvzt3jdCDxr748tBVdZkCpNiCcQ6BmKvyiCcs9Z9yA3JyC3fHTgCd1KfMk4Dl",
@@ -1788,6 +1843,23 @@
    "sumBy": "claude",
    "until": "2026-11-14",
    "sumKey": "3dfc643b25ccd79e"
+  },
+  {
+   "id": "fb:https://facebook.com/groups/1289633928950754/posts/1847360796511395",
+   "kind": "local",
+   "tier": "local",
+   "url": "https://facebook.com/groups/1289633928950754/posts/1847360796511395",
+   "posted": "2026-11-10",
+   "source": "Skyhaven Games",
+   "credit": "Skyhaven Games, on Facebook",
+   "via": [
+    "muse"
+   ],
+   "title": "Skyhaven Games Sunday Skirmish start time confirmed",
+   "sum": "The Sunday Skirmish starts at 5 PM Sunday, not the time shown in the event software. Registered players can submit decks now, and Riftatlas can export a text deck list if needed.",
+   "sumBy": "claude",
+   "until": "2026-11-15",
+   "sumKey": "1aa89841ebde6ed7"
   },
   {
    "id": "fb:https://facebook.com/RottysCreations/posts/pfbid02NtzvyUtwmetu75A8eWuZsjzzUou3roajaSK9fduarCWKebeKjuF3tpeyBUxt9Jf9l",
