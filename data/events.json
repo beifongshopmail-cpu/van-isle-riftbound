@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-09T12:24:42.314Z",
- "generated_local": "2026-12-09T05:24:42-07:00",
+ "generated_at": "2026-12-10T03:58:02.887Z",
+ "generated_local": "2026-12-09T20:58:02-07:00",
  "window_start": "2026-12-09T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 40,
-   "added": 40
+   "returned": 41,
+   "added": 41
   },
   {
    "name": "Sidney",
@@ -35,8 +35,8 @@
    "name": "Nanaimo",
    "region": "island",
    "source": "playriftbound",
-   "returned": 3,
-   "added": 3
+   "returned": 4,
+   "added": 4
   },
   {
    "name": "Parksville",
@@ -159,9 +159,9 @@
   }
  ],
  "totals": {
-  "fetched": 57,
-  "unique": 66,
-  "prev_unique": 67,
+  "fetched": 59,
+  "unique": 67,
+  "prev_unique": 66,
   "recent": [
    {
     "d": "2026-11-26",
@@ -217,7 +217,7 @@
    },
    {
     "d": "2026-12-09",
-    "n": 66
+    "n": 67
    }
   ]
  },
@@ -233,9 +233,9 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-08",
-  "listed": 42,
-  "added": 9,
+  "run": "2026-12-09",
+  "listed": 41,
+  "added": 8,
   "error": null
  },
  "other_towns": [],
@@ -253,7 +253,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 3,
+   "reg": 8,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -261,6 +261,31 @@
    "wins": 2,
    "sid": 2069,
    "store": "Gauntlet",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
+  },
+  {
+   "id": "rb117757569021823099",
+   "name": "weekly Nexus Night",
+   "type": "nexus",
+   "start": "2026-12-09T19:00:00-07:00",
+   "end": null,
+   "day": "2026-12-09",
+   "time": "7:00 PM",
+   "venue": "Sports Card Alley",
+   "city": "Nanaimo",
+   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
+   "region": "island",
+   "cap": 16,
+   "reg": 7,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
+   "store": "Sports Card Alley",
    "swiss": 3,
    "cut": false,
    "bo": 3
@@ -388,7 +413,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -415,7 +440,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -442,7 +467,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -522,31 +547,29 @@
    "bo": 3
   },
   {
-   "id": "st362786859967",
-   "name": "Riftbound League - Legends Tournament",
-   "type": "other",
+   "id": "rb117758163743757371",
+   "name": "Gauntlet Games Nexus Night",
+   "type": "nexus",
    "start": "2026-12-16T18:00:00-07:00",
    "end": null,
    "day": "2026-12-16",
    "time": "6:00 PM",
    "venue": "Gauntlet Games",
    "city": "Victoria",
-   "address": "",
+   "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
-   "cap": null,
+   "cap": 16,
    "reg": 0,
-   "cents": 0,
+   "cents": 500,
    "currency": "CAD",
    "updated": null,
    "round": null,
-   "wins": null,
+   "wins": 2,
    "sid": 2069,
    "store": "Gauntlet",
-   "src": "store",
-   "url": "https://www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7jqYRv545cyQyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl",
-   "conf": "2026-12-08",
-   "swiss": null,
-   "cut": null
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117525498944171474",
@@ -671,7 +694,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -773,7 +796,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7jqYRv545cyQyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -800,7 +823,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -877,7 +900,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7jqYRv545cyQyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
@@ -954,7 +977,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-08",
+   "conf": "2026-12-09",
    "swiss": null,
    "cut": null
   },
