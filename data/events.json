@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T15:07:07.186Z",
- "generated_local": "2026-12-10T08:07:07-07:00",
+ "generated_at": "2026-12-11T06:26:08.437Z",
+ "generated_local": "2026-12-10T23:26:08-07:00",
  "window_start": "2026-12-10T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 57,
   "unique": 65,
-  "prev_unique": 67,
+  "prev_unique": 65,
   "recent": [
    {
     "d": "2026-11-27",
@@ -233,8 +233,8 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-09",
-  "listed": 41,
+  "run": "2026-12-10",
+  "listed": 59,
   "added": 8,
   "error": null
  },
@@ -244,16 +244,16 @@
    "id": "rb117525496661669390",
    "name": "North Park Picture Framing and Collectables Open Play",
    "type": "open",
-   "start": "2026-12-10T06:00:00-07:00",
+   "start": "2026-12-10T18:00:00-07:00",
    "end": null,
    "day": "2026-12-10",
-   "time": "6:00 AM",
+   "time": "6:00 PM",
    "venue": "North Park Picture Framing and Collectables",
    "city": "Victoria",
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 0,
+   "reg": 6,
    "cents": 0,
    "currency": "CAD",
    "updated": null,
@@ -303,7 +303,7 @@
    "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 10,
+   "reg": 12,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -363,7 +363,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-09",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -390,7 +390,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-09",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -417,7 +417,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-09",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -434,7 +434,7 @@
    "address": "444 Lerwick Rd Unit 405, Courtenay, BC V9N 0A9, Canada",
    "region": "island",
    "cap": 32,
-   "reg": 6,
+   "reg": 5,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
@@ -644,7 +644,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-09",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -745,8 +745,8 @@
    "sid": 2069,
    "store": "Gauntlet",
    "src": "store",
-   "url": "https://www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7jqYRv545cyQyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl",
-   "conf": "2026-12-09",
+   "url": "https://www.gauntletgamesvictoria.ca/events",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -773,7 +773,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-09",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -849,8 +849,8 @@
    "sid": 2069,
    "store": "Gauntlet",
    "src": "store",
-   "url": "https://www.facebook.com/GauntletGamesVictoria/posts/pfbid02nZ29wvEmd7jqYRv545cyQyUrxF3689JXhQ91aqMx5UC1Ta4QWHSy3YdtUxoQqw3pl",
-   "conf": "2026-12-09",
+   "url": "https://www.gauntletgamesvictoria.ca/events",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -927,7 +927,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-09",
+   "conf": "2026-12-10",
    "swiss": null,
    "cut": null
   },
@@ -1044,7 +1044,7 @@
    "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
    "region": "victoria",
    "cap": 18,
-   "reg": 9,
+   "reg": 10,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -1371,7 +1371,7 @@
    "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
    "region": "victoria",
    "cap": 18,
-   "reg": 8,
+   "reg": 9,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
