@@ -11,14 +11,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:rb117766459644698497@van-isle-riftbound
-DTSTAMP:20261211T160831Z
+DTSTAMP:20261212T062340Z
 DTSTART:20261213T010000Z
 DTEND:20261213T040000Z
 SUMMARY:Everything games Saturday evening Nexus Night
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Nexus Nights\nEverything Games\, Langford\n31 of 32 spots left\
- , checked Dec 11\, 9:08 AM\nFree\nSign up: https://playriftbound.com/en-US
- /events/117766459644698497
+ , checked Dec 11\, 11:23 PM\nFree\nSign up: https://playriftbound.com/en-U
+ S/events/117766459644698497
 URL:https://playriftbound.com/en-US/events/117766459644698497
 CATEGORIES:Nexus Nights
 STATUS:CONFIRMED
@@ -26,14 +26,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117766463966886477@van-isle-riftbound
-DTSTAMP:20261211T160831Z
+DTSTAMP:20261212T062340Z
 DTSTART:20261213T183000Z
 DTEND:20261213T213000Z
 SUMMARY:Everything Games Saturday morning Nexus Night
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Nexus Nights\nEverything Games\, Langford\n23 of 24 spots left\
- , checked Dec 11\, 9:08 AM\nFree\nSign up: https://playriftbound.com/en-US
- /events/117766463966886477
+ , checked Dec 11\, 11:23 PM\nFree\nSign up: https://playriftbound.com/en-U
+ S/events/117766463966886477
 URL:https://playriftbound.com/en-US/events/117766463966886477
 CATEGORIES:Nexus Nights
 STATUS:CONFIRMED
@@ -41,14 +41,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117096961730592935@van-isle-riftbound
-DTSTAMP:20261211T160831Z
+DTSTAMP:20261212T062340Z
 DTSTART:20261227T183000Z
 DTEND:20261227T213000Z
 SUMMARY:Radiance summoner skirmish
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Summoner Skirmish\nEverything Games\, Langford\n31 of 32 spots 
- left\, checked Dec 11\, 9:08 AM\n$20.00 CAD\nSign up: https://playriftboun
- d.com/en-US/events/117096961730592935
+ left\, checked Dec 11\, 11:23 PM\n$20.00 CAD\nSign up: https://playriftbou
+ nd.com/en-US/events/117096961730592935
 URL:https://playriftbound.com/en-US/events/117096961730592935
 CATEGORIES:Summoner Skirmish
 STATUS:CONFIRMED
@@ -56,14 +56,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533557541460958@van-isle-riftbound
-DTSTAMP:20261211T160831Z
+DTSTAMP:20261212T062340Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Legacy Pre rift
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Pre-Rift\nEverything Games\, Langford\n20 of 24 spots left\, ch
- ecked Dec 11\, 9:08 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-
- US/events/117533557541460958
+ ecked Dec 11\, 11:23 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en
+ -US/events/117533557541460958
 URL:https://playriftbound.com/en-US/events/117533557541460958
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -71,14 +71,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533563518629686@van-isle-riftbound
-DTSTAMP:20261211T160831Z
+DTSTAMP:20261212T062340Z
 DTSTART:20270124T183000Z
 DTEND:20270124T213000Z
 SUMMARY:Legacy Pre rift
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Pre-Rift\nEverything Games\, Langford\n27 of 32 spots left\, ch
- ecked Dec 11\, 9:08 AM\n$45.00 USD\nSign up: https://playriftbound.com/en-
- US/events/117533563518629686
+ ecked Dec 11\, 11:23 PM\n$45.00 USD\nSign up: https://playriftbound.com/en
+ -US/events/117533563518629686
 URL:https://playriftbound.com/en-US/events/117533563518629686
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -86,14 +86,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533572584004975@van-isle-riftbound
-DTSTAMP:20261211T160831Z
+DTSTAMP:20261212T062340Z
 DTSTART:20270307T183000Z
 DTEND:20270307T213000Z
 SUMMARY:Legacy Nexus cup
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Event\nEverything Games\, Langford\n30 of 32 spots left\, check
- ed Dec 11\, 9:08 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/
- events/117533572584004975
+ ed Dec 11\, 11:23 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US
+ /events/117533572584004975
 URL:https://playriftbound.com/en-US/events/117533572584004975
 CATEGORIES:Event
 STATUS:CONFIRMED

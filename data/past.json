@@ -517,18 +517,6 @@
    "store": "North Park Framing",
    "region": "victoria",
    "sid": 18437
-  },
-  {
-   "id": "rb117560608744223758",
-   "name": "Gauntlet Games Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-11T18:00:00-07:00",
-   "day": "2026-11-11",
-   "venue": "Gauntlet Games",
-   "city": "Victoria",
-   "store": "Gauntlet",
-   "region": "victoria",
-   "sid": 2069
   }
  ]
 }
