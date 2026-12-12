@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "note": "Riot's own posts. Their text and Riot's articles are Riot's, word for word; sum is RAVI's summary (sumBy claude: written by Claude; first: Riot's first sentence). kind local: a local store's post, RAVI's summary only, never the store's words; hold: read and left out.",
  "items": [
+  {
+   "id": "fb:https://facebook.com/playriftbound/posts/pfbid033a5hW6vVpN7Y6LVfLgZMAKADxMJ2dATMUQCH6ZDmM8h4Tzqwxf31C3jXWA6YNVXWl",
+   "kind": "announcement",
+   "url": "https://facebook.com/playriftbound/posts/pfbid033a5hW6vVpN7Y6LVfLgZMAKADxMJ2dATMUQCH6ZDmM8h4Tzqwxf31C3jXWA6YNVXWl",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "We’re live on all official TFT and Riftbound channels! Join #ConvergenceFest now",
+   "via": [
+    "muse"
+   ],
+   "links": [
+    "https://x.com/playriftbound/status/2131343299386470739"
+   ],
+   "title": "ConvergenceFest is live on official channels now",
+   "sum": "Riot says ConvergenceFest is live now on all official TFT and Riftbound channels. The post gives no further details.",
+   "sumBy": "claude",
+   "dates": [
+    {
+     "what": "event",
+     "label": "ConvergenceFest live now",
+     "from": "2026-12-11"
+    }
+   ],
+   "sumKey": "97b5984047a8382a"
+  },
+  {
+   "id": "fb:https://youtube.com/post/UgkxeD6eaCri9joIa5ax1RjL_xjzSm-2vpn9",
+   "kind": "announcement",
+   "url": "https://youtube.com/post/UgkxeD6eaCri9joIa5ax1RjL_xjzSm-2vpn9",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on YouTube",
+   "text": "Hello, Vegas. 😎 #ConvergenceFest starts today. See you there!",
+   "via": [
+    "muse"
+   ],
+   "video": true,
+   "title": "ConvergenceFest starts today in Vegas",
+   "sum": "ConvergenceFest begins today, December 11, 2026, in Vegas. The official post invites players to attend.",
+   "sumBy": "claude",
+   "dates": [
+    {
+     "what": "event",
+     "label": "ConvergenceFest starts in Vegas",
+     "from": "2026-12-11"
+    }
+   ],
+   "sumKey": "d6b1faede1a945b1"
+  },
+  {
+   "id": "fb:https://facebook.com/playriftbound/posts/pfbid02HJZ1Cck7gx1AuE7yYskwMh1vyn1zm7ovkPhZHfquM3gcNrxNJdeVYyDRrSxR3zh4l",
+   "kind": "announcement",
+   "url": "https://facebook.com/playriftbound/posts/pfbid02HJZ1Cck7gx1AuE7yYskwMh1vyn1zm7ovkPhZHfquM3gcNrxNJdeVYyDRrSxR3zh4l",
+   "posted": "2026-12-10",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "Vegas, the spotlight is on you! 🪩🎤 #ConvergenceFest is bringing the energy to @hyperxarena, and we're just getting warmed up.",
+   "via": [
+    "muse"
+   ],
+   "links": [
+    "https://x.com/playriftbound/status/2131240725362950335"
+   ],
+   "title": "ConvergenceFest teased for HyperX Arena in Vegas",
+   "sum": "Riot teases ConvergenceFest at HyperX Arena in Vegas. The post gives no dates or other details.",
+   "sumBy": "claude",
+   "sumKey": "ef2326cfbe029130"
+  },
   {
    "id": "fb:https://x.com/playriftbound/status/2130980912816939456",
    "kind": "announcement",
@@ -23,7 +92,45 @@
      "from": "2026-12-11"
     }
    ],
-   "sumKey": "d5162bce43a306e8"
+   "sumKey": "d5162bce43a306e8",
+   "links": []
+  },
+  {
+   "id": "fb:https://x.com/playriftbound/status/2131141371574829110",
+   "kind": "announcement",
+   "url": "https://x.com/playriftbound/status/2131141371574829110",
+   "posted": "2026-12-10",
+   "source": "Riftbound",
+   "credit": "Riot, on X",
+   "text": "Looking to collect your badge for #ConvergenceFest? Make sure you enter the North Hall entrance along Paradise Road and take an immediate right down the hallway, where you'll find the badge pickup area. Your weekend starts here! #Riftbound",
+   "via": [
+    "muse"
+   ],
+   "title": "ConvergenceFest badge pickup: North Hall, Paradise Road",
+   "sum": "Collect your ConvergenceFest badge at the North Hall entrance off Paradise Road, then take an immediate right down the hallway to the pickup area. The post gives no event dates.",
+   "sumBy": "claude",
+   "sumKey": "ed7a8bf7e5a5ae36"
+  },
+  {
+   "id": "fb:https://facebook.com/playriftbound/posts/pfbid0bxc5kvzt3jdCDxr748tBVdZkCpNiCcQ6BmKvyiCcs9Z9yA3JyC3fHTgCd1KfMk4Dl",
+   "kind": "announcement",
+   "url": "https://facebook.com/playriftbound/posts/pfbid0bxc5kvzt3jdCDxr748tBVdZkCpNiCcQ6BmKvyiCcs9Z9yA3JyC3fHTgCd1KfMk4Dl",
+   "posted": "2026-12-09",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "Don’t miss your chance to add more star power to your stash! ⭐ \n\nFind a participating LGS near you: https://riot.com/4iWoNm5",
+   "via": [
+    "muse"
+   ],
+   "links": [
+    "https://x.com/playriftbound/status/2130392183962268005",
+    "https://youtube.com/post/UgkxjCS0KfbSe7xDhBJiMhn9rsE-3O5dx8kC",
+    "https://playriftbound.com/en-us/events/"
+   ],
+   "title": "Find participating local stores for Riftbound",
+   "sum": "Riot's post encourages players to find a participating local game store to add more cards to their collection. It gives no dates or event details.",
+   "sumBy": "claude",
+   "sumKey": "268dde79c512cecd"
   },
   {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid0WQSHMXow31cGk78996iV5Uds5uijvGerVBBvtyURKMQa1QUfShbuHf2Ar1EbmaUGl",
@@ -82,27 +189,6 @@
    "sum": "Players whose event is missing from the listing can fill out a Google Form or visit the RB tournament operations booth once the venue opens.",
    "sumBy": "claude",
    "sumKey": "78262f09b3c35c02"
-  },
-  {
-   "id": "fb:https://facebook.com/playriftbound/posts/pfbid0bxc5kvzt3jdCDxr748tBVdZkCpNiCcQ6BmKvyiCcs9Z9yA3JyC3fHTgCd1KfMk4Dl",
-   "kind": "announcement",
-   "url": "https://facebook.com/playriftbound/posts/pfbid0bxc5kvzt3jdCDxr748tBVdZkCpNiCcQ6BmKvyiCcs9Z9yA3JyC3fHTgCd1KfMk4Dl",
-   "posted": "2026-12-08",
-   "source": "Riftbound",
-   "credit": "Riot, on Facebook",
-   "text": "Don’t miss your chance to add more star power to your stash! ⭐ \n\nFind a participating LGS near you: https://riot.com/4iWoNm5",
-   "via": [
-    "muse"
-   ],
-   "links": [
-    "https://x.com/playriftbound/status/2130392183962268005",
-    "https://youtube.com/post/UgkxjCS0KfbSe7xDhBJiMhn9rsE-3O5dx8kC",
-    "https://playriftbound.com/en-us/events/"
-   ],
-   "title": "Riftbound promotion at participating local game stores",
-   "sum": "Riot Games invites players to find participating local game stores for a Riftbound promotion. The post does not say when it runs.",
-   "sumBy": "claude",
-   "sumKey": "b8dbef50e477d362"
   },
   {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid0ffy6ebLSntxa4hD7wtAqkh2b9hiSvviyzKbR5hfUuyiYEHmxi2wuuMo4WMPh4ttUl",
