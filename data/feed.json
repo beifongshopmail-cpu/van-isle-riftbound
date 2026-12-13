@@ -29,6 +29,130 @@
    "sumKey": "97b5984047a8382a"
   },
   {
+   "id": "fb:https://facebook.com/playriftbound/posts/pfbid0LqyibXaZ4ihFREuxvz5NJ2Aa24ALEvcUFzeS8MqvBtfFsN2D3bhUZeW8JHgzSJv3l",
+   "kind": "announcement",
+   "url": "https://facebook.com/playriftbound/posts/pfbid0LqyibXaZ4ihFREuxvz5NJ2Aa24ALEvcUFzeS8MqvBtfFsN2D3bhUZeW8JHgzSJv3l",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "THE MAIN EVENT STREAM IS LIVE! #ConvergenceFest 🔴 https://riot.com/3VVGr1V 🟣 https://riot.com/4AS3tWs ⚪️ https://riot.com/49aP0sN",
+   "via": [
+    "muse"
+   ],
+   "links": [
+    "https://x.com/playriftbound/status/2131529079715213640",
+    "https://youtube.com/post/UgkxV22RjyhveVsfIQfqi8wajwNsXtCV6CJh",
+    "https://youtube.com/@riftbound/streams",
+    "https://riot.com/4AS3tWs",
+    "https://riot.com/49aP0sN"
+   ],
+   "title": "ConvergenceFest main event stream is live now",
+   "sum": "The main event stream for ConvergenceFest is live, with separate links posted for three streams. The post gives no end time.",
+   "sumBy": "claude",
+   "dates": [
+    {
+     "what": "event",
+     "label": "Main event stream live now",
+     "from": "2026-12-11"
+    }
+   ],
+   "sumKey": "932b18ddf451a3ef"
+  },
+  {
+   "id": "fb:https://facebook.com/reel/1789295708808260",
+   "kind": "announcement",
+   "url": "https://facebook.com/reel/1789295708808260",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "We're kinda surprised it made it that far tbh. #ConvergenceFest",
+   "via": [
+    "muse"
+   ],
+   "video": true,
+   "title": "Riot post on ConvergenceFest gives no details",
+   "sum": "Riot Games posted a brief note saying they are surprised something made it so far, tagged to ConvergenceFest. The post includes no event details, dates, or next steps.",
+   "sumBy": "claude",
+   "sumKey": "29dda8a20c002cb6"
+  },
+  {
+   "id": "fb:https://facebook.com/reel/1849038486342246",
+   "kind": "announcement",
+   "url": "https://facebook.com/reel/1849038486342246",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "You'll be hearing from my agent.",
+   "via": [
+    "muse"
+   ],
+   "video": true,
+   "title": "Riot Games post: a brief message with no details",
+   "sum": "The post is a single line saying the author will be hearing from their agent. It gives no event, release, or dates.",
+   "sumBy": "claude",
+   "sumKey": "52e268f3136393ab"
+  },
+  {
+   "id": "fb:https://facebook.com/reel/2192760138276706",
+   "kind": "announcement",
+   "url": "https://facebook.com/reel/2192760138276706",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on Facebook",
+   "text": "Convergence Fest done quick 🏃💨 Shoutout Choncc.",
+   "via": [
+    "muse"
+   ],
+   "links": [
+    "https://youtube.com/shorts/6RYTX0UszTM"
+   ],
+   "video": true,
+   "title": "Convergence Fest wraps up quickly",
+   "sum": "Convergence Fest has finished, and the post gives a shoutout to Choncc. No dates are given.",
+   "sumBy": "claude",
+   "sumKey": "a0e88eedb016918c"
+  },
+  {
+   "id": "fb:https://facebook.com/RottysCreations/posts/pfbid02ZMgJRoFgos3GR6G7W1X7CYyjWJQnHZLZsXDbfm5rMvKr8tz7ABFHQRXndibNSHx6l",
+   "kind": "local",
+   "tier": "local",
+   "url": "https://facebook.com/RottysCreations/posts/pfbid02ZMgJRoFgos3GR6G7W1X7CYyjWJQnHZLZsXDbfm5rMvKr8tz7ABFHQRXndibNSHx6l",
+   "posted": "2026-12-11",
+   "source": "Rotty's Creations",
+   "credit": "Rotty's Creations, on Facebook",
+   "via": [
+    "muse"
+   ],
+   "title": "Rotty's Creations Hosts Mini Card Show Saturday",
+   "sum": "Rotty's Creations is holding a small card show on December 12 with fresh bulk and singles to browse and vendors attending. Stop by to hunt for cards and see what's on offer.",
+   "sumBy": "claude",
+   "until": "2026-12-12",
+   "sumKey": "2557daef3fe020a6"
+  },
+  {
+   "id": "fb:https://x.com/playriftbound/status/2131602516425031931",
+   "kind": "announcement",
+   "url": "https://x.com/playriftbound/status/2131602516425031931",
+   "posted": "2026-12-11",
+   "source": "Riftbound",
+   "credit": "Riot, on X",
+   "text": "Day 1 of #ConvergenceFest is in the books! 📚 See you tomorrow for Day 2 of the Regional Championship NA.",
+   "via": [
+    "muse"
+   ],
+   "title": "Regional Championship NA Day 2 Is Tomorrow",
+   "sum": "Day 1 of ConvergenceFest has finished. Day 2 of the Regional Championship NA is tomorrow, December 12, 2026.",
+   "sumBy": "claude",
+   "dates": [
+    {
+     "what": "event",
+     "label": "Regional Championship NA Day 2",
+     "from": "2026-12-12"
+    }
+   ],
+   "sumKey": "969487ceea1f72e9"
+  },
+  {
    "id": "fb:https://youtube.com/post/UgkxeD6eaCri9joIa5ax1RjL_xjzSm-2vpn9",
    "kind": "announcement",
    "url": "https://youtube.com/post/UgkxeD6eaCri9joIa5ax1RjL_xjzSm-2vpn9",
@@ -110,6 +234,34 @@
    "sum": "Collect your ConvergenceFest badge at the North Hall entrance off Paradise Road, then take an immediate right down the hallway to the pickup area. The post gives no event dates.",
    "sumBy": "claude",
    "sumKey": "ed7a8bf7e5a5ae36"
+  },
+  {
+   "id": "fb:https://youtube.com/watch",
+   "kind": "announcement",
+   "url": "https://youtube.com/watch",
+   "posted": "2026-12-10",
+   "source": "Riftbound",
+   "credit": "Riot, on YouTube",
+   "text": "Welcome to Vegas! We’re kicking off Convergence Fest with a look at the venue, the players, and everything happening this weekend…",
+   "via": [
+    "muse"
+   ],
+   "video": true,
+   "sum": "Riftbound's Convergence Fest is starting in Vegas, with a look at the venue, the players and the weekend's events. The festival runs this weekend.",
+   "sumBy": "claude",
+   "sumKey": "32c94526d0f78b52",
+   "title": "Convergence Fest kicks off in Vegas this weekend",
+   "links": [
+    "https://twitch.tv/videos/2955798637"
+   ],
+   "dates": [
+    {
+     "what": "event",
+     "label": "Convergence Fest weekend in Vegas",
+     "from": "2026-12-12",
+     "to": "2026-12-13"
+    }
+   ]
   },
   {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid0bxc5kvzt3jdCDxr748tBVdZkCpNiCcQ6BmKvyiCcs9Z9yA3JyC3fHTgCd1KfMk4Dl",
@@ -2086,26 +2238,6 @@
     }
    ],
    "sumKey": "c20613015637c916"
-  },
-  {
-   "id": "fb:https://youtube.com/watch",
-   "kind": "event",
-   "url": "https://youtube.com/watch",
-   "posted": "2026-11-08",
-   "source": "Riftbound",
-   "credit": "Riot, on YouTube",
-   "text": "Riftbound Regional Championship Europe - Day 3 (Top 8)",
-   "via": [
-    "muse"
-   ],
-   "video": true,
-   "sum": "The Riftbound Regional Championship Europe has reached Day 3, the Top 8 stage. The post gives no dates or times for this stage.",
-   "sumBy": "claude",
-   "sumKey": "3be624be45a3c784",
-   "title": "Riftbound Regional Championship Europe Day 3 Top 8",
-   "links": [
-    "https://twitch.tv/videos/2922937997"
-   ]
   },
   {
    "id": "fb:https://facebook.com/groups/1289633928950754/permalink/1845310586716416",
