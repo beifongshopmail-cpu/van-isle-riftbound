@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-13T05:05:45.253Z",
- "generated_local": "2026-12-12T22:05:45-07:00",
- "window_start": "2026-12-12T07:00:00.000Z",
+ "generated_at": "2026-12-13T14:12:42.961Z",
+ "generated_local": "2026-12-13T07:12:42-07:00",
+ "window_start": "2026-12-13T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 40,
-   "added": 40
+   "returned": 37,
+   "added": 37
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 57,
-  "unique": 66,
-  "prev_unique": 62,
+  "fetched": 54,
+  "unique": 62,
+  "prev_unique": 66,
   "recent": [
-   {
-    "d": "2026-11-29",
-    "n": 71
-   },
    {
     "d": "2026-11-30",
     "n": 98
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-12",
     "n": 66
+   },
+   {
+    "d": "2026-12-13",
+    "n": 62
    }
   ]
  },
@@ -235,113 +235,11 @@
  "store_posts": {
   "run": "2026-12-12",
   "listed": 63,
-  "added": 9,
+  "added": 8,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117089949895350173",
-   "name": "Radiance Summoner Skirmish II",
-   "type": "skirmish",
-   "start": "2026-12-12T11:30:00-07:00",
-   "end": null,
-   "day": "2026-12-12",
-   "time": "11:30 AM",
-   "venue": "Elite4 Games",
-   "city": "Langford",
-   "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
-   "region": "victoria",
-   "cap": 16,
-   "reg": 12,
-   "cents": 2000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": "019fb060-927e-7709-b9cb-32c53ec8c895",
-   "store": "Elite4",
-   "swiss": 4,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "rb117525541553071992",
-   "name": "North Park Picture Framing and Collectables Nexus Nights",
-   "type": "nexus",
-   "start": "2026-12-12T12:00:00-07:00",
-   "end": null,
-   "day": "2026-12-12",
-   "time": "12:00 PM",
-   "venue": "North Park Picture Framing and Collectables",
-   "city": "Victoria",
-   "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
-   "region": "victoria",
-   "cap": 28,
-   "reg": 4,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 18437,
-   "store": "North Park Framing",
-   "swiss": 4,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "st738602872898",
-   "name": "Riftbound Nexus Night",
-   "type": "other",
-   "start": "2026-12-12T17:00:00-07:00",
-   "end": "2026-12-12T21:00:00-07:00",
-   "day": "2026-12-12",
-   "time": "5:00 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Courtenay",
-   "address": "",
-   "region": "island",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 902,
-   "store": "Colossal Courtenay",
-   "src": "store",
-   "url": "https://www.facebook.com/photo?fbid=1621404380001824&set=a.476505937825013",
-   "conf": "2026-12-12",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "rb117766459644698497",
-   "name": "Everything games Saturday evening Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-12T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-12",
-   "time": "6:00 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
-   "region": "victoria",
-   "cap": 32,
-   "reg": 3,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 16866,
-   "store": "Everything Games",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "rb117766463966886477",
    "name": "Everything Games Saturday morning Nexus Night",
@@ -405,7 +303,7 @@
    "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 1,
+   "reg": 2,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
