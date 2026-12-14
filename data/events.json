@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T14:12:42.961Z",
- "generated_local": "2026-12-13T07:12:42-07:00",
+ "generated_at": "2026-12-14T04:10:09.938Z",
+ "generated_local": "2026-12-13T21:10:09-07:00",
  "window_start": "2026-12-13T07:00:00.000Z",
  "anchors": [
   {
@@ -160,8 +160,8 @@
  ],
  "totals": {
   "fetched": 54,
-  "unique": 62,
-  "prev_unique": 66,
+  "unique": 64,
+  "prev_unique": 62,
   "recent": [
    {
     "d": "2026-11-30",
@@ -217,7 +217,7 @@
    },
    {
     "d": "2026-12-13",
-    "n": 62
+    "n": 64
    }
   ]
  },
@@ -233,9 +233,9 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-12",
-  "listed": 63,
-  "added": 8,
+  "run": "2026-12-13",
+  "listed": 62,
+  "added": 10,
   "error": null
  },
  "other_towns": [],
@@ -253,7 +253,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 1,
+   "reg": 3,
    "cents": 0,
    "currency": "CAD",
    "updated": null,
@@ -303,7 +303,7 @@
    "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 2,
+   "reg": 7,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -363,7 +363,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -515,7 +515,61 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
+   "swiss": null,
+   "cut": null
+  },
+  {
+   "id": "st150319105042",
+   "name": "Riftbound Saturday",
+   "type": "other",
+   "start": "2026-12-19T19:00:00-07:00",
+   "end": null,
+   "day": "2026-12-19",
+   "time": "7:00 PM",
+   "venue": "Everything Games",
+   "city": "Langford",
+   "address": "",
+   "region": "victoria",
+   "cap": null,
+   "reg": 0,
+   "cents": 600,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": null,
+   "sid": 16866,
+   "store": "Everything Games",
+   "src": "store",
+   "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
+   "conf": "2026-12-13",
+   "swiss": null,
+   "cut": null
+  },
+  {
+   "id": "st956660231592",
+   "name": "Riftbound Sunday",
+   "type": "other",
+   "start": "2026-12-20T12:30:00-07:00",
+   "end": null,
+   "day": "2026-12-20",
+   "time": "12:30 PM",
+   "venue": "Everything Games",
+   "city": "Langford",
+   "address": "",
+   "region": "victoria",
+   "cap": null,
+   "reg": 0,
+   "cents": 600,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": null,
+   "sid": 16866,
+   "store": "Everything Games",
+   "src": "store",
+   "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -617,7 +671,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -644,7 +698,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -671,7 +725,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -748,7 +802,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -775,7 +829,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },
@@ -852,7 +906,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-12",
+   "conf": "2026-12-13",
    "swiss": null,
    "cut": null
   },

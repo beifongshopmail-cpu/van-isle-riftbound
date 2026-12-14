@@ -541,18 +541,6 @@
    "store": "Elite4",
    "region": "victoria",
    "sid": "019fb060-927e-7709-b9cb-32c53ec8c895"
-  },
-  {
-   "id": "rb117454327448500237",
-   "name": "Skyhaven Friday Learn to Play",
-   "type": "learn",
-   "start": "2026-11-13T18:00:00-07:00",
-   "day": "2026-11-13",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "store": "Skyhaven",
-   "region": "victoria",
-   "sid": 4294
   }
  ]
 }
