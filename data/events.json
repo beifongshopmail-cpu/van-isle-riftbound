@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T04:10:09.938Z",
- "generated_local": "2026-12-13T21:10:09-07:00",
- "window_start": "2026-12-13T07:00:00.000Z",
+ "generated_at": "2026-12-14T15:20:43.085Z",
+ "generated_local": "2026-12-14T08:20:43-07:00",
+ "window_start": "2026-12-14T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 37,
-   "added": 37
+   "returned": 35,
+   "added": 35
   },
   {
    "name": "Sidney",
@@ -56,8 +56,8 @@
    "name": "Courtenay",
    "region": "island",
    "source": "playriftbound",
-   "returned": 4,
-   "added": 4
+   "returned": 3,
+   "added": 3
   },
   {
    "name": "Campbell River",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 54,
-  "unique": 64,
-  "prev_unique": 62,
+  "fetched": 51,
+  "unique": 61,
+  "prev_unique": 64,
   "recent": [
-   {
-    "d": "2026-11-30",
-    "n": 98
-   },
    {
     "d": "2026-12-01",
     "n": 97
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-13",
     "n": 64
+   },
+   {
+    "d": "2026-12-14",
+    "n": 61
    }
   ]
  },
@@ -240,81 +240,6 @@
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117766463966886477",
-   "name": "Everything Games Saturday morning Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-13T11:30:00-07:00",
-   "end": null,
-   "day": "2026-12-13",
-   "time": "11:30 AM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
-   "region": "victoria",
-   "cap": 24,
-   "reg": 3,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 16866,
-   "store": "Everything Games",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "rb117089949356892554",
-   "name": "Radiance Summoner Skirmish II @ Colossal Cards & Collectables Courtenay",
-   "type": "skirmish",
-   "start": "2026-12-13T15:00:00-07:00",
-   "end": null,
-   "day": "2026-12-13",
-   "time": "3:00 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Courtenay",
-   "address": "444 Lerwick Rd Unit 405, Courtenay, BC V9N 0A9, Canada",
-   "region": "island",
-   "cap": 32,
-   "reg": 6,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 902,
-   "store": "Colossal Courtenay",
-   "swiss": 5,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "rb117454321388311216",
-   "name": "Skyhaven Sunday Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-13T17:00:00-07:00",
-   "end": null,
-   "day": "2026-12-13",
-   "time": "5:00 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
-   "region": "victoria",
-   "cap": 24,
-   "reg": 7,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "rb117695637561381240",
    "name": "Nexus Night December wk3",
