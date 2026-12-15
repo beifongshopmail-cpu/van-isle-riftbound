@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T15:20:43.085Z",
- "generated_local": "2026-12-14T08:20:43-07:00",
- "window_start": "2026-12-14T07:00:00.000Z",
+ "generated_at": "2026-12-15T10:37:34.207Z",
+ "generated_local": "2026-12-15T03:37:34-07:00",
+ "window_start": "2026-12-15T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 35,
-   "added": 35
+   "returned": 34,
+   "added": 34
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 51,
-  "unique": 61,
-  "prev_unique": 64,
+  "fetched": 50,
+  "unique": 60,
+  "prev_unique": 61,
   "recent": [
-   {
-    "d": "2026-12-01",
-    "n": 97
-   },
    {
     "d": "2026-12-02",
     "n": 108
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-14",
     "n": 61
+   },
+   {
+    "d": "2026-12-15",
+    "n": 60
    }
   ]
  },
@@ -233,38 +233,13 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-13",
-  "listed": 62,
+  "run": "2026-12-14",
+  "listed": 59,
   "added": 10,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117695637561381240",
-   "name": "Nexus Night December wk3",
-   "type": "nexus",
-   "start": "2026-12-14T17:15:00-07:00",
-   "end": null,
-   "day": "2026-12-14",
-   "time": "5:15 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
-   "region": "victoria",
-   "cap": 14,
-   "reg": 0,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "st858058364653",
    "name": "Riftbound Casual Play Nights",
@@ -288,7 +263,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -305,7 +280,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 0,
+   "reg": 1,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -440,7 +415,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -467,7 +442,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -494,7 +469,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -596,7 +571,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -623,7 +598,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -650,7 +625,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -727,7 +702,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -754,7 +729,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -831,7 +806,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-13",
+   "conf": "2026-12-14",
    "swiss": null,
    "cut": null
   },
@@ -1098,7 +1073,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 1,
+   "reg": 0,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
