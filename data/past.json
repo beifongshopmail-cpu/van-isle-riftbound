@@ -493,18 +493,6 @@
    "store": "Skyhaven",
    "region": "victoria",
    "sid": 4294
-  },
-  {
-   "id": "rb117606968523210429",
-   "name": "sunday morning nexus \"night\"",
-   "type": "nexus",
-   "start": "2026-11-15T11:30:00-07:00",
-   "day": "2026-11-15",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "store": "Everything Games",
-   "region": "victoria",
-   "sid": 16866
   }
  ]
 }
