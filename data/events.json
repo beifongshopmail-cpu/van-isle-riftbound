@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T06:21:52.379Z",
- "generated_local": "2026-12-15T23:21:52-07:00",
- "window_start": "2026-12-15T07:00:00.000Z",
+ "generated_at": "2026-12-16T12:07:31.899Z",
+ "generated_local": "2026-12-16T05:07:31-07:00",
+ "window_start": "2026-12-16T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
@@ -160,13 +160,9 @@
  ],
  "totals": {
   "fetched": 50,
-  "unique": 69,
+  "unique": 67,
   "prev_unique": 69,
   "recent": [
-   {
-    "d": "2026-12-02",
-    "n": 108
-   },
    {
     "d": "2026-12-03",
     "n": 119
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-15",
     "n": 69
+   },
+   {
+    "d": "2026-12-16",
+    "n": 67
    }
   ]
  },
@@ -235,65 +235,11 @@
  "store_posts": {
   "run": "2026-12-15",
   "listed": 67,
-  "added": 19,
+  "added": 17,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st858058364653",
-   "name": "Riftbound Casual Play Nights",
-   "type": "open",
-   "start": "2026-12-15T17:00:00-07:00",
-   "end": "2026-12-15T20:00:00-07:00",
-   "day": "2026-12-15",
-   "time": "5:00 PM",
-   "venue": "Rotty's Creations",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": "st-rottys-creations-victoria",
-   "store": "Rotty's",
-   "src": "store",
-   "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-15",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "st943022550866",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-15T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-15",
-   "time": "6:30 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "rb117758163743757371",
    "name": "Gauntlet Games Nexus Night",
