@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T12:07:31.899Z",
- "generated_local": "2026-12-16T05:07:31-07:00",
+ "generated_at": "2026-12-16T21:32:56.519Z",
+ "generated_local": "2026-12-16T14:32:56-07:00",
  "window_start": "2026-12-16T07:00:00.000Z",
  "anchors": [
   {
@@ -35,8 +35,8 @@
    "name": "Nanaimo",
    "region": "island",
    "source": "playriftbound",
-   "returned": 3,
-   "added": 3
+   "returned": 6,
+   "added": 6
   },
   {
    "name": "Parksville",
@@ -159,9 +159,9 @@
   }
  ],
  "totals": {
-  "fetched": 50,
-  "unique": 67,
-  "prev_unique": 69,
+  "fetched": 53,
+  "unique": 70,
+  "prev_unique": 67,
   "recent": [
    {
     "d": "2026-12-03",
@@ -217,7 +217,7 @@
    },
    {
     "d": "2026-12-16",
-    "n": 67
+    "n": 70
    }
   ]
  },
@@ -233,8 +233,8 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-15",
-  "listed": 67,
+  "run": "2026-12-16",
+  "listed": 65,
   "added": 17,
   "error": null
  },
@@ -253,7 +253,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 3,
+   "reg": 5,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -261,6 +261,31 @@
    "wins": 2,
    "sid": 2069,
    "store": "Gauntlet",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
+  },
+  {
+   "id": "rb117797304910206023",
+   "name": "wed dec16th nexus night",
+   "type": "nexus",
+   "start": "2026-12-16T19:00:00-07:00",
+   "end": null,
+   "day": "2026-12-16",
+   "time": "7:00 PM",
+   "venue": "Sports Card Alley",
+   "city": "Nanaimo",
+   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
+   "region": "island",
+   "cap": 16,
+   "reg": 6,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
+   "store": "Sports Card Alley",
    "swiss": 3,
    "cut": false,
    "bo": 3
@@ -313,7 +338,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -340,7 +365,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -367,7 +392,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -394,7 +419,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -411,7 +436,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 9,
+   "reg": 10,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
@@ -446,7 +471,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -523,7 +548,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -550,7 +575,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -577,7 +602,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -604,7 +629,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -706,7 +731,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -733,7 +758,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -760,9 +785,34 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
+  },
+  {
+   "id": "rb117797310852058336",
+   "name": "wed dec 23rd nexus night",
+   "type": "nexus",
+   "start": "2026-12-23T19:00:00-07:00",
+   "end": null,
+   "day": "2026-12-23",
+   "time": "7:00 PM",
+   "venue": "Sports Card Alley",
+   "city": "Nanaimo",
+   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
+   "region": "island",
+   "cap": 16,
+   "reg": 2,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
+   "store": "Sports Card Alley",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "st684775549422",
@@ -787,7 +837,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -864,7 +914,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -891,7 +941,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -918,9 +968,34 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
+  },
+  {
+   "id": "rb117797318132663856",
+   "name": "wed dec 30th nexus night",
+   "type": "nexus",
+   "start": "2026-12-30T19:00:00-07:00",
+   "end": null,
+   "day": "2026-12-30",
+   "time": "7:00 PM",
+   "venue": "Sports Card Alley",
+   "city": "Nanaimo",
+   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
+   "region": "island",
+   "cap": 16,
+   "reg": 2,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
+   "store": "Sports Card Alley",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117525501863027294",
@@ -995,7 +1070,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-15",
+   "conf": "2026-12-16",
    "swiss": null,
    "cut": null
   },
@@ -1312,7 +1387,7 @@
    "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 6,
+   "reg": 7,
    "cents": 5000,
    "currency": "CAD",
    "updated": null,
@@ -1764,7 +1839,7 @@
    "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 5,
+   "reg": 6,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
