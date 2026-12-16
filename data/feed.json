@@ -1862,6 +1862,20 @@
    "sumKey": "15ffd383b0221445"
   },
   {
+   "id": "fb:https://facebook.com/groups/1289633928950754/posts/1854080269172781",
+   "kind": "local",
+   "tier": "local",
+   "url": "https://facebook.com/groups/1289633928950754/posts/1854080269172781",
+   "posted": "2026-11-16",
+   "source": "Skyhaven Games",
+   "credit": "Skyhaven Games, on Facebook",
+   "via": [
+    "muse"
+   ],
+   "hold": "skip",
+   "sumKey": "7d40f3be4d6784c3"
+  },
+  {
    "id": "fb:https://facebook.com/playriftbound/posts/pfbid02MbkoQ25jKZAVCdwWLQvo1NE1JHAJexRASqfhzzJXzTahmqJhoBaXZrtzgPwVtQfXl",
    "kind": "announcement",
    "url": "https://facebook.com/playriftbound/posts/pfbid02MbkoQ25jKZAVCdwWLQvo1NE1JHAJexRASqfhzzJXzTahmqJhoBaXZrtzgPwVtQfXl",
@@ -2092,6 +2106,7 @@
    "credit": "Riot, on Instagram",
    "text": "Avoid the Sunday Scaries and lock in your entries! Dr. Mundo says there's only ONE day left to enter the Worlds and T1 Player Bundle drawings. Registration closes November 16 at 9 AM PST. Don't miss out!",
    "via": [
+    "discord",
     "muse"
    ],
    "links": [
