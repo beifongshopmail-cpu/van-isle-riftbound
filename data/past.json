@@ -481,18 +481,6 @@
    "store": "Gauntlet",
    "region": "victoria",
    "sid": 2069
-  },
-  {
-   "id": "rb117073785007006396",
-   "name": "Radiance Skirmish #1",
-   "type": "skirmish",
-   "start": "2026-11-15T17:00:00-07:00",
-   "day": "2026-11-15",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "store": "Skyhaven",
-   "region": "victoria",
-   "sid": 4294
   }
  ]
 }

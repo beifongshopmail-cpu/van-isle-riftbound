@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T20:03:53.797Z",
- "generated_local": "2026-12-15T13:03:53-07:00",
+ "generated_at": "2026-12-16T06:21:52.379Z",
+ "generated_local": "2026-12-15T23:21:52-07:00",
  "window_start": "2026-12-15T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 50,
   "unique": 69,
-  "prev_unique": 60,
+  "prev_unique": 69,
   "recent": [
    {
     "d": "2026-12-02",
@@ -307,7 +307,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 1,
+   "reg": 3,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
