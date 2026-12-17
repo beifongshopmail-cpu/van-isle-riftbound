@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T21:32:56.519Z",
- "generated_local": "2026-12-16T14:32:56-07:00",
+ "generated_at": "2026-12-17T06:55:29.450Z",
+ "generated_local": "2026-12-16T23:55:29-07:00",
  "window_start": "2026-12-16T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 53,
   "unique": 70,
-  "prev_unique": 67,
+  "prev_unique": 70,
   "recent": [
    {
     "d": "2026-12-03",
@@ -253,7 +253,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 5,
+   "reg": 13,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -278,7 +278,7 @@
    "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 6,
+   "reg": 10,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -436,7 +436,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 10,
+   "reg": 11,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
@@ -1387,7 +1387,7 @@
    "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 7,
+   "reg": 8,
    "cents": 5000,
    "currency": "CAD",
    "updated": null,
