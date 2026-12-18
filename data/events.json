@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T06:19:02.800Z",
- "generated_local": "2026-12-17T23:19:02-07:00",
- "window_start": "2026-12-17T07:00:00.000Z",
+ "generated_at": "2026-12-18T17:59:30.340Z",
+ "generated_local": "2026-12-18T10:59:30-07:00",
+ "window_start": "2026-12-18T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 33,
-   "added": 33
+   "returned": 32,
+   "added": 32
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 51,
-  "unique": 68,
+  "fetched": 50,
+  "unique": 65,
   "prev_unique": 68,
   "recent": [
-   {
-    "d": "2026-12-04",
-    "n": 122
-   },
    {
     "d": "2026-12-05",
     "n": 120
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-17",
     "n": 68
+   },
+   {
+    "d": "2026-12-18",
+    "n": 65
    }
   ]
  },
@@ -233,92 +233,13 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-16",
-  "listed": 65,
-  "added": 17,
+  "run": "2026-12-18",
+  "listed": 61,
+  "added": 15,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117525498944171474",
-   "name": "North Park Picture Framing and Collectables Open Play",
-   "type": "open",
-   "start": "2026-12-17T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-17",
-   "time": "6:00 PM",
-   "venue": "North Park Picture Framing and Collectables",
-   "city": "Victoria",
-   "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
-   "region": "victoria",
-   "cap": 28,
-   "reg": 3,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 1,
-   "sid": 18437,
-   "store": "North Park Framing",
-   "swiss": 5,
-   "cut": false,
-   "bo": 1
-  },
-  {
-   "id": "st299201330865",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-17T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-17",
-   "time": "6:30 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 16866,
-   "store": "Everything Games",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "st614867255844",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-17T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-17",
-   "time": "6:30 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "st030776673252",
    "name": "Nexus Night",
@@ -342,7 +263,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -369,7 +290,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -386,7 +307,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 11,
+   "reg": 13,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
@@ -421,7 +342,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -498,7 +419,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -525,7 +446,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -552,7 +473,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -579,7 +500,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -681,7 +602,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -708,7 +629,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -735,7 +656,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -787,7 +708,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -864,7 +785,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://www.facebook.com/RottysCreations/posts/pfbid02bJpX1mACbigYr3U1H9gRxn4g9xRQn6ya1m2n1MVkkWyF3rgbdVALwYQsyNjJVPYJl",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -891,7 +812,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -918,7 +839,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -1020,7 +941,7 @@
    "store": "Colossal Courtenay",
    "src": "store",
    "url": "https://www.facebook.com/photo?fbid=1614135377395391&set=a.476505937825013",
-   "conf": "2026-12-16",
+   "conf": "2026-12-18",
    "swiss": null,
    "cut": null
   },
@@ -1062,7 +983,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 4,
+   "reg": 5,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -1162,7 +1083,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 1,
+   "reg": 2,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -1337,7 +1258,7 @@
    "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 8,
+   "reg": 9,
    "cents": 5000,
    "currency": "CAD",
    "updated": null,
