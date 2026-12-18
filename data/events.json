@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T18:13:54.077Z",
- "generated_local": "2026-12-17T11:13:54-07:00",
+ "generated_at": "2026-12-18T06:19:02.800Z",
+ "generated_local": "2026-12-17T23:19:02-07:00",
  "window_start": "2026-12-17T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 51,
   "unique": 68,
-  "prev_unique": 70,
+  "prev_unique": 68,
   "recent": [
    {
     "d": "2026-12-04",
@@ -253,7 +253,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 0,
+   "reg": 3,
    "cents": 0,
    "currency": "CAD",
    "updated": null,
