@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T17:59:30.340Z",
- "generated_local": "2026-12-18T10:59:30-07:00",
+ "generated_at": "2026-12-19T05:57:14.415Z",
+ "generated_local": "2026-12-18T22:57:14-07:00",
  "window_start": "2026-12-18T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 50,
   "unique": 65,
-  "prev_unique": 68,
+  "prev_unique": 65,
   "recent": [
    {
     "d": "2026-12-05",
@@ -542,7 +542,7 @@
    "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 1,
+   "reg": 2,
    "cents": 500,
    "currency": "CAD",
    "updated": null,

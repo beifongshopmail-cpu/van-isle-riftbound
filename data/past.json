@@ -493,30 +493,6 @@
    "store": "North Park Framing",
    "region": "victoria",
    "sid": 18437
-  },
-  {
-   "id": "rb117638532167547816",
-   "name": "weekly Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-18T19:00:00-07:00",
-   "day": "2026-11-18",
-   "venue": "Sports Card Alley",
-   "city": "Nanaimo",
-   "store": "Sports Card Alley",
-   "region": "island",
-   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e"
-  },
-  {
-   "id": "rb117560610583491608",
-   "name": "Gauntlet Games Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-18T18:00:00-07:00",
-   "day": "2026-11-18",
-   "venue": "Gauntlet Games",
-   "city": "Victoria",
-   "store": "Gauntlet",
-   "region": "victoria",
-   "sid": 2069
   }
  ]
 }
