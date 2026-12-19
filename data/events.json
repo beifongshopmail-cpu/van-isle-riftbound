@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T05:57:14.415Z",
- "generated_local": "2026-12-18T22:57:14-07:00",
- "window_start": "2026-12-18T07:00:00.000Z",
+ "generated_at": "2026-12-19T17:28:35.609Z",
+ "generated_local": "2026-12-19T10:28:35-07:00",
+ "window_start": "2026-12-19T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
@@ -160,13 +160,9 @@
  ],
  "totals": {
   "fetched": 50,
-  "unique": 65,
+  "unique": 64,
   "prev_unique": 65,
   "recent": [
-   {
-    "d": "2026-12-05",
-    "n": 120
-   },
    {
     "d": "2026-12-06",
     "n": 113
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-18",
     "n": 65
+   },
+   {
+    "d": "2026-12-19",
+    "n": 64
    }
   ]
  },
@@ -235,38 +235,11 @@
  "store_posts": {
   "run": "2026-12-18",
   "listed": 61,
-  "added": 15,
+  "added": 14,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st030776673252",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-18T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-18",
-   "time": "6:30 PM",
-   "venue": "Gauntlet Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 2069,
-   "store": "Gauntlet",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-18",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "st697127178845",
    "name": "Summoner Skirmish",
@@ -725,7 +698,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 1,
+   "reg": 2,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
