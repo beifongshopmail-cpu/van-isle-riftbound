@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-19T17:28:35.609Z",
- "generated_local": "2026-12-19T10:28:35-07:00",
+ "generated_at": "2026-12-20T05:56:39.395Z",
+ "generated_local": "2026-12-19T22:56:39-07:00",
  "window_start": "2026-12-19T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 32,
-   "added": 32
+   "returned": 33,
+   "added": 33
   },
   {
    "name": "Sidney",
@@ -159,9 +159,9 @@
   }
  ],
  "totals": {
-  "fetched": 50,
+  "fetched": 51,
   "unique": 64,
-  "prev_unique": 65,
+  "prev_unique": 64,
   "recent": [
    {
     "d": "2026-12-06",
@@ -235,7 +235,7 @@
  "store_posts": {
   "run": "2026-12-18",
   "listed": 61,
-  "added": 14,
+  "added": 13,
   "error": null
  },
  "other_towns": [],
@@ -280,7 +280,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 13,
+   "reg": 16,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
@@ -424,6 +424,31 @@
    "cut": null
   },
   {
+   "id": "rb117815940347914490",
+   "name": "sunday morning nexus night",
+   "type": "nexus",
+   "start": "2026-12-20T11:30:00-07:00",
+   "end": null,
+   "day": "2026-12-20",
+   "time": "11:30 AM",
+   "venue": "Everything Games",
+   "city": "Langford",
+   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
+   "region": "victoria",
+   "cap": 16,
+   "reg": 0,
+   "cents": 0,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": 16866,
+   "store": "Everything Games",
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
+  },
+  {
    "id": "st839014930480",
    "name": "Summoner Skirmish",
    "type": "other",
@@ -446,33 +471,6 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284&lng=-123.3656&distance=40234",
-   "conf": "2026-12-18",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "st956660231592",
-   "name": "Riftbound Sunday",
-   "type": "other",
-   "start": "2026-12-20T12:30:00-07:00",
-   "end": null,
-   "day": "2026-12-20",
-   "time": "12:30 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 600,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 16866,
-   "store": "Everything Games",
-   "src": "store",
-   "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
    "conf": "2026-12-18",
    "swiss": null,
    "cut": null
@@ -956,7 +954,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 5,
+   "reg": 6,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
