@@ -4,18 +4,18 @@ PRODID:-//van-isle-riftbound//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:st258928872338@van-isle-riftbound
+UID:st794642702689@van-isle-riftbound
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=America/Vancouver:20261229T183000
-DTEND;TZID=America/Vancouver:20261229T213000
-SUMMARY:Nexus Night
-LOCATION:Skyhaven Games
-DESCRIPTION:Event\nSkyhaven Games\, Victoria\n$10.00 CAD\nFrom the store's 
+DTSTART;TZID=America/Vancouver:20270120T180000
+DTEND;TZID=America/Vancouver:20270120T210000
+SUMMARY:Riftbound Nexus Night at Gauntlet Games
+LOCATION:Gauntlet Games
+DESCRIPTION:Event\nGauntlet Games\, Victoria\n$10.00 CAD\nFrom the store's 
  own post\, not on PlayRiftbound. Check with the store before you go.\nThe 
  post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&la
- t=48.4284&lng=-123.3656&distance=40234
+ t=48.4284207&lng=-123.36564440000001&distance=40234
 URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
- 8.4284&lng=-123.3656&distance=40234
+ 8.4284207&lng=-123.36564440000001&distance=40234
 CATEGORIES:Event
 STATUS:CONFIRMED
 TRANSP:OPAQUE

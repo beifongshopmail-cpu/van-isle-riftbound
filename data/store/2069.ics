@@ -10,28 +10,11 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:st839014930480@van-isle-riftbound
-DTSTAMP:20261220T055639Z
-DTSTART:20261220T190000Z
-DTEND:20261220T220000Z
-SUMMARY:Summoner Skirmish
-LOCATION:Gauntlet Games
-DESCRIPTION:Event\nGauntlet Games\, Victoria\n$15.00 CAD\nFrom the store's 
- own post\, not on PlayRiftbound. Check with the store before you go.\nThe 
- post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&la
- t=48.4284&lng=-123.3656&distance=40234
-URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
- 8.4284&lng=-123.3656&distance=40234
-CATEGORIES:Event
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:st811528325386@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+UID:st752736182663@van-isle-riftbound
+DTSTAMP:20261220T173743Z
 DTSTART:20261224T010000Z
 DTEND:20261224T040000Z
-SUMMARY:Riftbound League - Legends Tournament
+SUMMARY:Riftbound Tournament
 LOCATION:Gauntlet Games
 DESCRIPTION:Event\nGauntlet Games\, Victoria\nFrom the store's own post\, n
  ot on PlayRiftbound. Check with the store before you go.\nThe post: https:
@@ -42,11 +25,11 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:st618607509866@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+UID:st104193147946@van-isle-riftbound
+DTSTAMP:20261220T173743Z
 DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
-SUMMARY:Riftbound League - Legends Tournament
+SUMMARY:Riftbound Tournament
 LOCATION:Gauntlet Games
 DESCRIPTION:Event\nGauntlet Games\, Victoria\nFrom the store's own post\, n
  ot on PlayRiftbound. Check with the store before you go.\nThe post: https:
@@ -58,13 +41,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117129753104838820@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+DTSTAMP:20261220T173743Z
 DTSTART:20270109T180000Z
 DTEND:20270109T210000Z
 SUMMARY:Gauntlet Games Radiance Skirmish 2
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Summoner Skirmish\nGauntlet Games\, Victoria\n32 of 32 spots le
- ft\, checked Dec 19\, 10:56 PM\nFree\nSign up: https://playriftbound.com/e
+ ft\, checked Dec 20\, 10:37 AM\nFree\nSign up: https://playriftbound.com/e
  n-US/events/117129753104838820
 URL:https://playriftbound.com/en-US/events/117129753104838820
 CATEGORIES:Summoner Skirmish
@@ -72,14 +55,48 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:st236581263366@van-isle-riftbound
+DTSTAMP:20261220T173743Z
+DTSTART:20270114T010000Z
+DTEND:20270114T040000Z
+SUMMARY:Riftbound Nexus Night at Gauntlet Games
+LOCATION:Gauntlet Games
+DESCRIPTION:Event\nGauntlet Games\, Victoria\n$10.00 CAD\nFrom the store's 
+ own post\, not on PlayRiftbound. Check with the store before you go.\nThe 
+ post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&la
+ t=48.4284207&lng=-123.36564440000001&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
+ 8.4284207&lng=-123.36564440000001&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:st794642702689@van-isle-riftbound
+DTSTAMP:20261220T173743Z
+DTSTART:20270121T010000Z
+DTEND:20270121T040000Z
+SUMMARY:Riftbound Nexus Night at Gauntlet Games
+LOCATION:Gauntlet Games
+DESCRIPTION:Event\nGauntlet Games\, Victoria\n$10.00 CAD\nFrom the store's 
+ own post\, not on PlayRiftbound. Check with the store before you go.\nThe 
+ post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&la
+ t=48.4284207&lng=-123.36564440000001&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
+ 8.4284207&lng=-123.36564440000001&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:rb117584991387629475@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+DTSTAMP:20261220T173743Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Gauntlet Games Legacy Pre-Rift 1
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Pre-Rift\nGauntlet Games\, Victoria\n32 of 32 spots left\, chec
- ked Dec 19\, 10:56 PM\nFree\nSign up: https://playriftbound.com/en-US/even
+ ked Dec 20\, 10:37 AM\nFree\nSign up: https://playriftbound.com/en-US/even
  ts/117584991387629475
 URL:https://playriftbound.com/en-US/events/117584991387629475
 CATEGORIES:Pre-Rift
@@ -88,13 +105,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117584996490151342@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+DTSTAMP:20261220T173743Z
 DTSTART:20270128T010000Z
 DTEND:20270128T040000Z
 SUMMARY:Gauntlet Games Legacy Pre-Rift 2
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Pre-Rift\nGauntlet Games\, Victoria\n28 of 28 spots left\, chec
- ked Dec 19\, 10:56 PM\nFree\nSign up: https://playriftbound.com/en-US/even
+ ked Dec 20\, 10:37 AM\nFree\nSign up: https://playriftbound.com/en-US/even
  ts/117584996490151342
 URL:https://playriftbound.com/en-US/events/117584996490151342
 CATEGORIES:Pre-Rift
@@ -103,13 +120,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117588153864541188@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+DTSTAMP:20261220T173743Z
 DTSTART:20270227T180000Z
 DTEND:20270227T210000Z
 SUMMARY:Gauntlet Games Legacy Nexus Cup
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Event\nGauntlet Games\, Victoria\n32 of 32 spots left\, checked
-  Dec 19\, 10:56 PM\n$15.00 CAD\nSign up: https://playriftbound.com/en-US/e
+  Dec 20\, 10:37 AM\n$15.00 CAD\nSign up: https://playriftbound.com/en-US/e
  vents/117588153864541188
 URL:https://playriftbound.com/en-US/events/117588153864541188
 CATEGORIES:Event
@@ -118,13 +135,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117588162386359218@van-isle-riftbound
-DTSTAMP:20261220T055639Z
+DTSTAMP:20261220T173743Z
 DTSTART:20270327T180000Z
 DTEND:20270327T210000Z
 SUMMARY:Gauntlet Games Legacy Challenge Series
 LOCATION:1633 Hillside Ave #103\, Victoria\, BC V8T 2C4\, Canada
 DESCRIPTION:Event\nGauntlet Games\, Victoria\n32 of 32 spots left\, checked
-  Dec 19\, 10:56 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/e
+  Dec 20\, 10:37 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/e
  vents/117588162386359218
 URL:https://playriftbound.com/en-US/events/117588162386359218
 CATEGORIES:Event
