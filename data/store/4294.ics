@@ -10,23 +10,8 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:rb117454338043678755@van-isle-riftbound
-DTSTAMP:20261221T065801Z
-DTSTART:20261221T000000Z
-DTEND:20261221T030000Z
-SUMMARY:Skyahven Sunday Nexus Night
-LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
-DESCRIPTION:Nexus Nights\nSkyhaven Games\, Victoria\n21 of 24 spots left\, 
- checked Dec 20\, 11:58 PM\n$5.00 CAD\nSign up: https://playriftbound.com/e
- n-US/events/117454338043678755
-URL:https://playriftbound.com/en-US/events/117454338043678755
-CATEGORIES:Nexus Nights
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:st212872594200@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270103T200000Z
 DTEND:20270103T230000Z
 SUMMARY:Riftbound Nexus Night at Skyhaven Games
@@ -43,14 +28,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117073792152834647@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270111T000000Z
 DTEND:20270111T030000Z
 SUMMARY:Radiance Skirmish #2
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Summoner Skirmish\nSkyhaven Games\, Victoria\n32 of 32 spots le
- ft\, checked Dec 20\, 11:58 PM\n$10.00 CAD\nSign up: https://playriftbound
- .com/en-US/events/117073792152834647
+ ft\, checked Dec 21\, 2:29 PM\n$10.00 CAD\nSign up: https://playriftbound.
+ com/en-US/events/117073792152834647
 URL:https://playriftbound.com/en-US/events/117073792152834647
 CATEGORIES:Summoner Skirmish
 STATUS:CONFIRMED
@@ -58,7 +43,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st915161935094@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270117T200000Z
 DTEND:20270117T230000Z
 SUMMARY:Riftbound Nexus Night at Skyhaven Games
@@ -75,14 +60,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520566570008520@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270125T000000Z
 DTEND:20270125T030000Z
 SUMMARY:Skyhaven Legacy Pre-Rift Sunday
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Pre-Rift\nSkyhaven Games\, Victoria\n32 of 32 spots left\, chec
- ked Dec 20\, 11:58 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-U
- S/events/117520566570008520
+ ked Dec 21\, 2:29 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US
+ /events/117520566570008520
 URL:https://playriftbound.com/en-US/events/117520566570008520
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -90,14 +75,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520575246477805@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270125T200000Z
 DTEND:20270125T230000Z
 SUMMARY:Skyhaven Legacy Pre-Rift Monday Afternoon
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Pre-Rift\nSkyhaven Games\, Victoria\n24 of 24 spots left\, chec
- ked Dec 20\, 11:58 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-U
- S/events/117520575246477805
+ ked Dec 21\, 2:29 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US
+ /events/117520575246477805
 URL:https://playriftbound.com/en-US/events/117520575246477805
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -105,14 +90,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520569907363874@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270126T000000Z
 DTEND:20270126T030000Z
 SUMMARY:Skyhaven Legacy Pre-Rift Monday Evening
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Pre-Rift\nSkyhaven Games\, Victoria\n32 of 32 spots left\, chec
- ked Dec 20\, 11:58 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-U
- S/events/117520569907363874
+ ked Dec 21\, 2:29 PM\n$36.00 CAD\nSign up: https://playriftbound.com/en-US
+ /events/117520569907363874
 URL:https://playriftbound.com/en-US/events/117520569907363874
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -120,7 +105,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st870951854118@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270207T200000Z
 DTEND:20270207T230000Z
 SUMMARY:Legacy Nexus Cup
@@ -137,14 +122,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520594838845121@van-isle-riftbound
-DTSTAMP:20261221T065801Z
+DTSTAMP:20261221T212956Z
 DTSTART:20270301T000000Z
 DTEND:20270301T030000Z
 SUMMARY:Skyhaven Legacy Nexus Cup
 LOCATION:3458 Tillicum Rd\, Victoria\, BC V8Z 4H3\, Canada
 DESCRIPTION:Event\nSkyhaven Games\, Victoria\n32 of 32 spots left\, checked
-  Dec 20\, 11:58 PM\n$10.00 CAD\nSign up: https://playriftbound.com/en-US/e
- vents/117520594838845121
+  Dec 21\, 2:29 PM\n$10.00 CAD\nSign up: https://playriftbound.com/en-US/ev
+ ents/117520594838845121
 URL:https://playriftbound.com/en-US/events/117520594838845121
 CATEGORIES:Event
 STATUS:CONFIRMED
