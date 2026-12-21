@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T17:37:43.276Z",
- "generated_local": "2026-12-20T10:37:43-07:00",
+ "generated_at": "2026-12-21T06:58:01.066Z",
+ "generated_local": "2026-12-20T23:58:01-07:00",
  "window_start": "2026-12-20T07:00:00.000Z",
  "anchors": [
   {
@@ -49,8 +49,8 @@
    "name": "Port Alberni",
    "region": "island",
    "source": "playriftbound",
-   "returned": 2,
-   "added": 2
+   "returned": 3,
+   "added": 3
   },
   {
    "name": "Courtenay",
@@ -159,9 +159,9 @@
   }
  ],
  "totals": {
-  "fetched": 48,
-  "unique": 76,
-  "prev_unique": 64,
+  "fetched": 49,
+  "unique": 77,
+  "prev_unique": 76,
   "recent": [
    {
     "d": "2026-12-07",
@@ -217,7 +217,7 @@
    },
    {
     "d": "2026-12-20",
-    "n": 76
+    "n": 77
    }
   ]
  },
@@ -253,7 +253,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 2,
+   "reg": 5,
    "cents": 0,
    "currency": "CAD",
    "updated": null,
@@ -264,6 +264,31 @@
    "swiss": 3,
    "cut": false,
    "bo": 3
+  },
+  {
+   "id": "rb117820759751214164",
+   "name": "Nexus Night at The Card Corner",
+   "type": "nexus",
+   "start": "2026-12-20T14:30:00-07:00",
+   "end": null,
+   "day": "2026-12-20",
+   "time": "2:30 PM",
+   "venue": "The Card Corner & Games",
+   "city": "Port Alberni",
+   "address": "5262 Argyle St, Port Alberni, BC V9Y 1T9, Canada",
+   "region": "island",
+   "cap": 16,
+   "reg": 6,
+   "cents": 0,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 1,
+   "sid": "01a0310f-8c3a-78f3-a379-1c67b942326c",
+   "store": "Card Corner",
+   "swiss": 3,
+   "cut": false,
+   "bo": 1
   },
   {
    "id": "rb117170913739919281",
@@ -278,7 +303,7 @@
    "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 3,
+   "reg": 6,
    "cents": 1500,
    "currency": "CAD",
    "updated": null,
@@ -303,7 +328,7 @@
    "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
    "cap": 24,
-   "reg": 2,
+   "reg": 3,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -513,7 +538,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 4,
+   "reg": 5,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -1324,7 +1349,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 2,
+   "reg": 4,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -1426,7 +1451,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 6,
+   "reg": 8,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
