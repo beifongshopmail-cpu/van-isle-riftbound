@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T21:29:56.693Z",
- "generated_local": "2026-12-21T14:29:56-07:00",
- "window_start": "2026-12-21T07:00:00.000Z",
+ "generated_at": "2026-12-22T07:21:50.077Z",
+ "generated_local": "2026-12-22T00:21:50-07:00",
+ "window_start": "2026-12-22T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 29,
-   "added": 29
+   "returned": 28,
+   "added": 28
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 45,
-  "unique": 73,
-  "prev_unique": 77,
+  "fetched": 44,
+  "unique": 71,
+  "prev_unique": 73,
   "recent": [
-   {
-    "d": "2026-12-08",
-    "n": 107
-   },
    {
     "d": "2026-12-09",
     "n": 67
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-21",
     "n": 73
+   },
+   {
+    "d": "2026-12-22",
+    "n": 71
    }
   ]
  },
@@ -235,63 +235,11 @@
  "store_posts": {
   "run": "2026-12-21",
   "listed": 49,
-  "added": 28,
+  "added": 27,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117695644401214130",
-   "name": "Nexus Night December Wk4",
-   "type": "nexus",
-   "start": "2026-12-21T17:15:00-07:00",
-   "end": null,
-   "day": "2026-12-21",
-   "time": "5:15 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
-   "region": "victoria",
-   "cap": 14,
-   "reg": 0,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "st881842823932",
-   "name": "Riftbound Nexus Night at Everything Games",
-   "type": "other",
-   "start": "2026-12-21T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-21",
-   "time": "6:30 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 16866,
-   "store": "Everything Games",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-21",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "st833570169160",
    "name": "Riftbound Casual Play Nights",
@@ -438,7 +386,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 5,
+   "reg": 6,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,

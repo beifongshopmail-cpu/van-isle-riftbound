@@ -10,25 +10,8 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:st881842823932@van-isle-riftbound
-DTSTAMP:20261221T212956Z
-DTSTART:20261222T013000Z
-DTEND:20261222T043000Z
-SUMMARY:Riftbound Nexus Night at Everything Games
-LOCATION:Everything Games
-DESCRIPTION:Event\nEverything Games\, Langford\n$10.00 CAD\nFrom the store'
- s own post\, not on PlayRiftbound. Check with the store before you go.\nTh
- e post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&
- lat=48.4284207&lng=-123.36564440000001&distance=40234
-URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
- 8.4284207&lng=-123.36564440000001&distance=40234
-CATEGORIES:Event
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:st850582024532@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20261227T020000Z
 DTEND:20261227T050000Z
 SUMMARY:Riftbound Saturday
@@ -43,14 +26,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117096961730592935@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20261227T183000Z
 DTEND:20261227T213000Z
 SUMMARY:Radiance summoner skirmish
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
-DESCRIPTION:Summoner Skirmish\nEverything Games\, Langford\n27 of 32 spots 
- left\, checked Dec 21\, 2:29 PM\n$20.00 CAD\nSign up: https://playriftboun
- d.com/en-US/events/117096961730592935
+DESCRIPTION:Summoner Skirmish\nEverything Games\, Langford\n26 of 32 spots 
+ left\, checked Dec 22\, 12:21 AM\n$20.00 CAD\nSign up: https://playriftbou
+ nd.com/en-US/events/117096961730592935
 URL:https://playriftbound.com/en-US/events/117096961730592935
 CATEGORIES:Summoner Skirmish
 STATUS:CONFIRMED
@@ -58,7 +41,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st840708447764@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20261229T013000Z
 DTEND:20261229T043000Z
 SUMMARY:Riftbound Nexus Night at Everything Games
@@ -75,7 +58,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st845024869930@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270105T013000Z
 DTEND:20270105T043000Z
 SUMMARY:Riftbound Nexus Night at Everything Games
@@ -92,7 +75,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st500040219529@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270112T013000Z
 DTEND:20270112T043000Z
 SUMMARY:Riftbound Nexus Night at Everything Games
@@ -109,7 +92,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st694256226862@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270119T013000Z
 DTEND:20270119T043000Z
 SUMMARY:Riftbound Nexus Night at Everything Games
@@ -126,14 +109,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520759300703415@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270123T000000Z
 DTEND:20270123T030000Z
 SUMMARY:Legacy Pre-Rift #1
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Pre-Rift\nElite4 Games\, Langford\n8 of 18 spots left\, checked
-  Dec 21\, 2:29 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/ev
- ents/117520759300703415
+  Dec 22\, 12:21 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/e
+ vents/117520759300703415
 URL:https://playriftbound.com/en-US/events/117520759300703415
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -141,14 +124,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533557541460958@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Legacy Pre rift
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Pre-Rift\nEverything Games\, Langford\n20 of 24 spots left\, ch
- ecked Dec 21\, 2:29 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-
- US/events/117533557541460958
+ ecked Dec 22\, 12:21 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en
+ -US/events/117533557541460958
 URL:https://playriftbound.com/en-US/events/117533557541460958
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -156,14 +139,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520785658195785@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270124T173000Z
 DTEND:20270124T203000Z
 SUMMARY:Legacy Pre-Rift #2
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Pre-Rift\nElite4 Games\, Langford\n9 of 18 spots left\, checked
-  Dec 21\, 2:29 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/ev
- ents/117520785658195785
+  Dec 22\, 12:21 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/e
+ vents/117520785658195785
 URL:https://playriftbound.com/en-US/events/117520785658195785
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -171,14 +154,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533563518629686@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270124T183000Z
 DTEND:20270124T213000Z
 SUMMARY:Legacy Pre rift
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Pre-Rift\nEverything Games\, Langford\n27 of 32 spots left\, ch
- ecked Dec 21\, 2:29 PM\n$45.00 USD\nSign up: https://playriftbound.com/en-
- US/events/117533563518629686
+ ecked Dec 22\, 12:21 AM\n$45.00 USD\nSign up: https://playriftbound.com/en
+ -US/events/117533563518629686
 URL:https://playriftbound.com/en-US/events/117533563518629686
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -186,14 +169,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117520791840455365@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270124T210000Z
 DTEND:20270125T000000Z
 SUMMARY:Legacy Pre-Rift #3
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Pre-Rift\nElite4 Games\, Langford\n10 of 18 spots left\, checke
- d Dec 21\, 2:29 PM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/e
- vents/117520791840455365
+ d Dec 22\, 12:21 AM\n$45.00 CAD\nSign up: https://playriftbound.com/en-US/
+ events/117520791840455365
 URL:https://playriftbound.com/en-US/events/117520791840455365
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -201,7 +184,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:st110317826626@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270126T013000Z
 DTEND:20270126T043000Z
 SUMMARY:Legacy Pre-Rift
@@ -218,14 +201,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560152232916078@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270213T173000Z
 DTEND:20270213T203000Z
 SUMMARY:Legacy Nexus Cup
 LOCATION:2770 Leigh Rd\, Front Unit # 136\, Victoria\, BC V9B 4G2\, Canada
 DESCRIPTION:Event\nElite4 Games\, Langford\n16 of 16 spots left\, checked D
- ec 21\, 2:29 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/even
- ts/117560152232916078
+ ec 22\, 12:21 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/eve
+ nts/117560152232916078
 URL:https://playriftbound.com/en-US/events/117560152232916078
 CATEGORIES:Event
 STATUS:CONFIRMED
@@ -233,14 +216,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117533572584004975@van-isle-riftbound
-DTSTAMP:20261221T212956Z
+DTSTAMP:20261222T072150Z
 DTSTART:20270307T183000Z
 DTEND:20270307T213000Z
 SUMMARY:Legacy Nexus cup
 LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
 DESCRIPTION:Event\nEverything Games\, Langford\n30 of 32 spots left\, check
- ed Dec 21\, 2:29 PM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US/
- events/117533572584004975
+ ed Dec 22\, 12:21 AM\n$20.00 CAD\nSign up: https://playriftbound.com/en-US
+ /events/117533572584004975
 URL:https://playriftbound.com/en-US/events/117533572584004975
 CATEGORIES:Event
 STATUS:CONFIRMED
