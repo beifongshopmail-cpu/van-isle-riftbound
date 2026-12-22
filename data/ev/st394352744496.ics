@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st394352744496@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270103T113000
+DTEND;TZID=America/Vancouver:20270103T143000
+SUMMARY:Riftbound Nexus Night
+LOCATION:Everything Games
+DESCRIPTION:Event\nEverything Games\, Langford\n$12.00 CAD\nFrom the store'
+ s own post\, not on PlayRiftbound. Check with the store before you go.\nTh
+ e post: https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&
+ lat=48.4284207&lng=-123.36564440000001&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=4
+ 8.4284207&lng=-123.36564440000001&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

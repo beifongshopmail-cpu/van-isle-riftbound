@@ -505,30 +505,6 @@
    "store": "Skyhaven",
    "region": "victoria",
    "sid": 4294
-  },
-  {
-   "id": "rb117170908777826678",
-   "name": "Colossal Cards Victoria Radiance Skirmish 1",
-   "type": "skirmish",
-   "start": "2026-11-22T12:00:00-07:00",
-   "day": "2026-11-22",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "store": "Colossal Victoria",
-   "region": "victoria",
-   "sid": 15103
-  },
-  {
-   "id": "rb117096953908084886",
-   "name": "Radiance Summoner skirmish",
-   "type": "skirmish",
-   "start": "2026-11-22T11:30:00-07:00",
-   "day": "2026-11-22",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "store": "Everything Games",
-   "region": "victoria",
-   "sid": 16866
   }
  ]
 }
