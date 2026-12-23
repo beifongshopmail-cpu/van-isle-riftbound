@@ -6,8 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:st850582024532@van-isle-riftbound
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=America/Vancouver:20261226T190000
-DTEND;TZID=America/Vancouver:20261226T220000
+DTSTART;TZID=America/Vancouver:20261226T180000
+DTEND;TZID=America/Vancouver:20261226T210000
 SUMMARY:Riftbound Saturday
 LOCATION:Everything Games
 DESCRIPTION:Event\nEverything Games\, Langford\nFrom the store's own post\,

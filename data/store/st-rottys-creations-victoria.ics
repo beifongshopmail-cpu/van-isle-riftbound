@@ -10,23 +10,8 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:st833570169160@van-isle-riftbound
-DTSTAMP:20261223T065600Z
-DTSTART:20261223T000000Z
-DTEND:20261223T030000Z
-SUMMARY:Riftbound Casual Play Nights
-LOCATION:Rotty's Creations
-DESCRIPTION:Open Play\nRotty's Creations\, Victoria\nFrom the store's own p
- ost\, not on PlayRiftbound. Check with the store before you go.\nThe post:
-  https://rottyscreations.com/
-URL:https://rottyscreations.com/
-CATEGORIES:Open Play
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:st289889936944@van-isle-riftbound
-DTSTAMP:20261223T065600Z
+DTSTAMP:20261223T192905Z
 DTSTART:20261230T000000Z
 DTEND:20261230T030000Z
 SUMMARY:Riftbound Casual Play Nights
