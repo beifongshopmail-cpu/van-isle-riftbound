@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T19:50:00.407Z",
- "generated_local": "2026-12-22T12:50:00-07:00",
+ "generated_at": "2026-12-23T06:56:00.413Z",
+ "generated_local": "2026-12-22T23:56:00-07:00",
  "window_start": "2026-12-22T07:00:00.000Z",
  "anchors": [
   {
@@ -161,7 +161,7 @@
  "totals": {
   "fetched": 44,
   "unique": 96,
-  "prev_unique": 71,
+  "prev_unique": 96,
   "recent": [
    {
     "d": "2026-12-09",
@@ -413,7 +413,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 6,
+   "reg": 7,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -860,7 +860,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 7,
+   "reg": 8,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
