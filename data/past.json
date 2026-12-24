@@ -3,6 +3,18 @@
  "days": 30,
  "events": [
   {
+   "id": "rb117797310852058336",
+   "name": "wed dec 23rd nexus night",
+   "type": "nexus",
+   "start": "2026-12-23T19:00:00-07:00",
+   "day": "2026-12-23",
+   "venue": "Sports Card Alley",
+   "city": "Nanaimo",
+   "store": "Sports Card Alley",
+   "region": "island",
+   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e"
+  },
+  {
    "id": "rb117695644401214130",
    "name": "Nexus Night December Wk4",
    "type": "nexus",
@@ -481,18 +493,6 @@
    "store": "Gauntlet",
    "region": "victoria",
    "sid": 2069
-  },
-  {
-   "id": "rb117667342518406036",
-   "name": "Colossal Cards Vic Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-23T17:15:00-07:00",
-   "day": "2026-11-23",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "store": "Colossal Victoria",
-   "region": "victoria",
-   "sid": 15103
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T19:29:05.642Z",
- "generated_local": "2026-12-23T12:29:05-07:00",
- "window_start": "2026-12-23T07:00:00.000Z",
+ "generated_at": "2026-12-24T07:07:29.621Z",
+ "generated_local": "2026-12-24T00:07:29-07:00",
+ "window_start": "2026-12-24T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
@@ -35,8 +35,8 @@
    "name": "Nanaimo",
    "region": "island",
    "source": "playriftbound",
-   "returned": 4,
-   "added": 4
+   "returned": 3,
+   "added": 3
   },
   {
    "name": "Parksville",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 44,
-  "unique": 93,
-  "prev_unique": 96,
+  "fetched": 43,
+  "unique": 91,
+  "prev_unique": 93,
   "recent": [
-   {
-    "d": "2026-12-10",
-    "n": 65
-   },
    {
     "d": "2026-12-11",
     "n": 64
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-23",
     "n": 93
+   },
+   {
+    "d": "2026-12-24",
+    "n": 91
    }
   ]
  },
@@ -235,63 +235,11 @@
  "store_posts": {
   "run": "2026-12-23",
   "listed": 75,
-  "added": 49,
+  "added": 48,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st752736182663",
-   "name": "Riftbound Tournament",
-   "type": "other",
-   "start": "2026-12-23T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-23",
-   "time": "6:00 PM",
-   "venue": "Gauntlet Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 2069,
-   "store": "Gauntlet",
-   "src": "store",
-   "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-23",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "rb117797310852058336",
-   "name": "wed dec 23rd nexus night",
-   "type": "nexus",
-   "start": "2026-12-23T19:00:00-07:00",
-   "end": null,
-   "day": "2026-12-23",
-   "time": "7:00 PM",
-   "venue": "Sports Card Alley",
-   "city": "Nanaimo",
-   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
-   "region": "island",
-   "cap": 16,
-   "reg": 4,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
-   "store": "Sports Card Alley",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "st850582024532",
    "name": "Riftbound Saturday",
