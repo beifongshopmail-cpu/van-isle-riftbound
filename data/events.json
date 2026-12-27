@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:56:04.585Z",
- "generated_local": "2026-12-26T10:56:04-07:00",
+ "generated_at": "2026-12-27T06:54:01.108Z",
+ "generated_local": "2026-12-26T23:54:01-07:00",
  "window_start": "2026-12-26T07:00:00.000Z",
  "anchors": [
   {
@@ -233,10 +233,10 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": "2026-12-26",
-  "listed": 95,
+  "run": null,
+  "listed": 0,
   "added": 48,
-  "error": null
+  "error": "digest 2026-12-26: HTTP 503"
  },
  "other_towns": [],
  "events": [
@@ -1584,7 +1584,7 @@
    "address": "444 Lerwick Rd Unit 405, Courtenay, BC V9N 0A9, Canada",
    "region": "island",
    "cap": 18,
-   "reg": 1,
+   "reg": 2,
    "cents": 4000,
    "currency": "CAD",
    "updated": null,
