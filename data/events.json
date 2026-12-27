@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T06:54:01.108Z",
- "generated_local": "2026-12-26T23:54:01-07:00",
- "window_start": "2026-12-26T07:00:00.000Z",
+ "generated_at": "2026-12-27T18:22:14.109Z",
+ "generated_local": "2026-12-27T11:22:14-07:00",
+ "window_start": "2026-12-27T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 28,
-   "added": 28
+   "returned": 30,
+   "added": 30
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 43,
+  "fetched": 45,
   "unique": 91,
   "prev_unique": 91,
   "recent": [
-   {
-    "d": "2026-12-13",
-    "n": 64
-   },
    {
     "d": "2026-12-14",
     "n": 61
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-26",
     "n": 91
+   },
+   {
+    "d": "2026-12-27",
+    "n": 91
    }
   ]
  },
@@ -233,40 +233,13 @@
  },
  "old_feed_error": null,
  "store_posts": {
-  "run": null,
-  "listed": 0,
-  "added": 48,
-  "error": "digest 2026-12-26: HTTP 503"
+  "run": "2026-12-27",
+  "listed": 94,
+  "added": 46,
+  "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st850582024532",
-   "name": "Riftbound Saturday",
-   "type": "other",
-   "start": "2026-12-26T18:00:00-07:00",
-   "end": "2026-12-26T21:00:00-07:00",
-   "day": "2026-12-26",
-   "time": "6:00 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 16866,
-   "store": "Everything Games",
-   "src": "store",
-   "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search",
-   "conf": "2026-12-26",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "rb117096961730592935",
    "name": "Radiance summoner skirmish",
@@ -280,7 +253,7 @@
    "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 9,
+   "reg": 10,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -315,9 +288,34 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
+  },
+  {
+   "id": "rb117859572622158815",
+   "name": "Sunday Nexus Night",
+   "type": "nexus",
+   "start": "2026-12-27T17:00:00-07:00",
+   "end": null,
+   "day": "2026-12-27",
+   "time": "5:00 PM",
+   "venue": "Skyhaven Games",
+   "city": "Victoria",
+   "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
+   "region": "victoria",
+   "cap": 24,
+   "reg": 1,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 2,
+   "sid": 4294,
+   "store": "Skyhaven",
+   "swiss": 5,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117695648918086433",
@@ -367,7 +365,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -394,7 +392,7 @@
    "store": "Rotty's",
    "src": "store",
    "url": "https://rottyscreations.com/",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -421,7 +419,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -448,7 +446,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://www.gauntletgamesvictoria.ca/events",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -525,7 +523,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -577,7 +575,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -604,36 +602,34 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
   {
-   "id": "st212872594200",
-   "name": "Riftbound Nexus Night at Skyhaven Games",
-   "type": "other",
-   "start": "2027-01-03T13:00:00-07:00",
+   "id": "rb117859575191117377",
+   "name": "Sunday Nexus Night",
+   "type": "nexus",
+   "start": "2027-01-03T17:00:00-07:00",
    "end": null,
    "day": "2027-01-03",
-   "time": "1:00 PM",
+   "time": "5:00 PM",
    "venue": "Skyhaven Games",
    "city": "Victoria",
-   "address": "",
+   "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
    "region": "victoria",
-   "cap": null,
+   "cap": 24,
    "reg": 0,
-   "cents": 1000,
+   "cents": 500,
    "currency": "CAD",
    "updated": null,
    "round": null,
-   "wins": null,
+   "wins": 2,
    "sid": 4294,
    "store": "Skyhaven",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
-   "swiss": null,
-   "cut": null
+   "swiss": 5,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117695665021141517",
@@ -683,7 +679,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -710,7 +706,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -787,7 +783,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -814,7 +810,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -841,7 +837,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -893,7 +889,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -920,7 +916,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -947,7 +943,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -974,7 +970,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1001,7 +997,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1028,7 +1024,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1055,7 +1051,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1082,7 +1078,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1109,7 +1105,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1136,7 +1132,7 @@
    "store": "Gauntlet",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1338,7 +1334,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1492,7 +1488,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1744,7 +1740,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1821,7 +1817,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1848,7 +1844,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1875,7 +1871,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1902,7 +1898,7 @@
    "store": "North Park Framing",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -1979,7 +1975,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2006,7 +2002,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2033,7 +2029,7 @@
    "store": "Colossal Victoria",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2060,7 +2056,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2087,7 +2083,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2164,7 +2160,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2191,7 +2187,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2218,7 +2214,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2245,7 +2241,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2272,7 +2268,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2324,7 +2320,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2376,7 +2372,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2403,7 +2399,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2455,7 +2451,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2482,7 +2478,7 @@
    "store": "Everything Games",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
@@ -2534,7 +2530,7 @@
    "store": "Skyhaven",
    "src": "store",
    "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-26",
+   "conf": "2026-12-27",
    "swiss": null,
    "cut": null
   },
