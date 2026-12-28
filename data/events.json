@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T18:22:14.109Z",
- "generated_local": "2026-12-27T11:22:14-07:00",
- "window_start": "2026-12-27T07:00:00.000Z",
+ "generated_at": "2026-12-28T07:49:04.413Z",
+ "generated_local": "2026-12-28T00:49:04-07:00",
+ "window_start": "2026-12-28T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 30,
-   "added": 30
+   "returned": 28,
+   "added": 28
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 45,
-  "unique": 91,
+  "fetched": 43,
+  "unique": 88,
   "prev_unique": 91,
   "recent": [
-   {
-    "d": "2026-12-14",
-    "n": 61
-   },
    {
     "d": "2026-12-15",
     "n": 69
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-27",
     "n": 91
+   },
+   {
+    "d": "2026-12-28",
+    "n": 88
    }
   ]
  },
@@ -235,88 +235,11 @@
  "store_posts": {
   "run": "2026-12-27",
   "listed": 94,
-  "added": 46,
+  "added": 45,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117096961730592935",
-   "name": "Radiance summoner skirmish",
-   "type": "skirmish",
-   "start": "2026-12-27T11:30:00-07:00",
-   "end": null,
-   "day": "2026-12-27",
-   "time": "11:30 AM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
-   "region": "victoria",
-   "cap": 32,
-   "reg": 10,
-   "cents": 2000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 16866,
-   "store": "Everything Games",
-   "swiss": 5,
-   "cut": true,
-   "bo": 3
-  },
-  {
-   "id": "st030405324223",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-27T12:00:00-07:00",
-   "end": null,
-   "day": "2026-12-27",
-   "time": "12:00 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-27",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "rb117859572622158815",
-   "name": "Sunday Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-27T17:00:00-07:00",
-   "end": null,
-   "day": "2026-12-27",
-   "time": "5:00 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "3458 Tillicum Rd, Victoria, BC V8Z 4H3, Canada",
-   "region": "victoria",
-   "cap": 24,
-   "reg": 1,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "swiss": 5,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "rb117695648918086433",
    "name": "Nexus Night December wk5",
