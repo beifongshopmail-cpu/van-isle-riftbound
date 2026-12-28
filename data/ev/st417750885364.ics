@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st417750885364@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270115T180000
+DTEND;TZID=America/Vancouver:20270115T210000
+SUMMARY:Riftbound Nexus Night
+LOCATION:AJ's Games
+DESCRIPTION:Event\nAJ's Games\, Campbell River\nFrom the store's own post\,
+  not on PlayRiftbound. Check with the store before you go.\nThe post: http
+ s://playriftbound.com/en-US/events/1284411
+URL:https://playriftbound.com/en-US/events/1284411
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

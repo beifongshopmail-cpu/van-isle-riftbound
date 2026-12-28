@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st739422156597@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270125T180000
+DTEND;TZID=America/Vancouver:20270125T210000
+SUMMARY:NEXUS NIGHT JANUARY WK4
+LOCATION:Colossal Cards & Collectables
+DESCRIPTION:Event\nColossal Cards & Collectables\, Victoria\nFrom the store
+ 's own post\, not on PlayRiftbound. Check with the store before you go.\nT
+ he post: https://playriftbound.com/en-US/events/1251026
+URL:https://playriftbound.com/en-US/events/1251026
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

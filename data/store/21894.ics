@@ -10,15 +10,45 @@ X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:st439684524093@van-isle-riftbound
+DTSTAMP:20261228T231319Z
+DTSTART:20270109T010000Z
+DTEND:20270109T040000Z
+SUMMARY:Riftbound Nexus Night
+LOCATION:AJ's Games
+DESCRIPTION:Event\nAJ's Games\, Campbell River\nFrom the store's own post\,
+  not on PlayRiftbound. Check with the store before you go.\nThe post: http
+ s://playriftbound.com/en-US/events/1284410
+URL:https://playriftbound.com/en-US/events/1284410
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:st417750885364@van-isle-riftbound
+DTSTAMP:20261228T231319Z
+DTSTART:20270116T010000Z
+DTEND:20270116T040000Z
+SUMMARY:Riftbound Nexus Night
+LOCATION:AJ's Games
+DESCRIPTION:Event\nAJ's Games\, Campbell River\nFrom the store's own post\,
+  not on PlayRiftbound. Check with the store before you go.\nThe post: http
+ s://playriftbound.com/en-US/events/1284411
+URL:https://playriftbound.com/en-US/events/1284411
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:rb117560253985210722@van-isle-riftbound
-DTSTAMP:20261228T074904Z
+DTSTAMP:20261228T231319Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Legacy Pre rift
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Pre-Rift\nAJ's Games\, Campbell River\n16 of 16 spots left\, ch
- ecked Dec 28\, 12:49 AM\n$40.00 CAD\nSign up: https://playriftbound.com/en
- -US/events/117560253985210722
+ ecked Dec 28\, 4:13 PM\n$40.00 CAD\nSign up: https://playriftbound.com/en-
+ US/events/117560253985210722
 URL:https://playriftbound.com/en-US/events/117560253985210722
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -26,14 +56,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117560257911341412@van-isle-riftbound
-DTSTAMP:20261228T074904Z
+DTSTAMP:20261228T231319Z
 DTSTART:20270124T000000Z
 DTEND:20270124T030000Z
 SUMMARY:Legacy Pre Rift
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Pre-Rift\nAJ's Games\, Campbell River\n16 of 16 spots left\, ch
- ecked Dec 28\, 12:49 AM\n$40.00 CAD\nSign up: https://playriftbound.com/en
- -US/events/117560257911341412
+ ecked Dec 28\, 4:13 PM\n$40.00 CAD\nSign up: https://playriftbound.com/en-
+ US/events/117560257911341412
 URL:https://playriftbound.com/en-US/events/117560257911341412
 CATEGORIES:Pre-Rift
 STATUS:CONFIRMED
@@ -41,14 +71,14 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:rb117566145685561435@van-isle-riftbound
-DTSTAMP:20261228T074904Z
+DTSTAMP:20261228T231319Z
 DTSTART:20270207T003000Z
 DTEND:20270207T033000Z
 SUMMARY:Legacy Nexus Cup
 LOCATION:615 11 Ave\, Campbell River\, BC V9W 4G5\, Canada
 DESCRIPTION:Event\nAJ's Games\, Campbell River\n16 of 16 spots left\, check
- ed Dec 28\, 12:49 AM\nFree\nSign up: https://playriftbound.com/en-US/event
- s/117566145685561435
+ ed Dec 28\, 4:13 PM\nFree\nSign up: https://playriftbound.com/en-US/events
+ /117566145685561435
 URL:https://playriftbound.com/en-US/events/117566145685561435
 CATEGORIES:Event
 STATUS:CONFIRMED

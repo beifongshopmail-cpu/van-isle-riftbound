@@ -4,16 +4,16 @@ PRODID:-//van-isle-riftbound//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:st104193147946@van-isle-riftbound
+UID:st707773720347@van-isle-riftbound
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=America/Vancouver:20261230T180000
-DTEND;TZID=America/Vancouver:20261230T210000
-SUMMARY:Riftbound Tournament
+DTSTART;TZID=America/Vancouver:20270210T180000
+DTEND;TZID=America/Vancouver:20270210T210000
+SUMMARY:Riftbound Nexus Night
 LOCATION:Gauntlet Games
 DESCRIPTION:Event\nGauntlet Games\, Victoria\nFrom the store's own post\, n
  ot on PlayRiftbound. Check with the store before you go.\nThe post: https:
- //www.gauntletgamesvictoria.ca/events
-URL:https://www.gauntletgamesvictoria.ca/events
+ //playriftbound.com/en-US/events/1239709
+URL:https://playriftbound.com/en-US/events/1239709
 CATEGORIES:Event
 STATUS:CONFIRMED
 TRANSP:OPAQUE

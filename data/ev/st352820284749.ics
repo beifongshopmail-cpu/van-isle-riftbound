@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st352820284749@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270126T180000
+DTEND;TZID=America/Vancouver:20270126T210000
+SUMMARY:Nexus Night Tuesday
+LOCATION:Skyhaven Games
+DESCRIPTION:Event\nSkyhaven Games\, Victoria\nFrom the store's own post\, n
+ ot on PlayRiftbound. Check with the store before you go.\nThe post: https:
+ //playriftbound.com/en-US/events/1290289
+URL:https://playriftbound.com/en-US/events/1290289
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

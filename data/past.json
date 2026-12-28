@@ -457,30 +457,6 @@
    "store": "Colossal Courtenay",
    "region": "island",
    "sid": 902
-  },
-  {
-   "id": "rb117525530886497800",
-   "name": "North Park Picture Framing and Collectables Nexus Nights",
-   "type": "nexus",
-   "start": "2026-11-28T12:00:00-07:00",
-   "day": "2026-11-28",
-   "venue": "North Park Picture Framing and Collectables",
-   "city": "Victoria",
-   "store": "North Park Framing",
-   "region": "victoria",
-   "sid": 18437
-  },
-  {
-   "id": "rb117690424724513428",
-   "name": "Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-28T10:30:00-07:00",
-   "day": "2026-11-28",
-   "venue": "Elite4 Games",
-   "city": "Langford",
-   "store": "Elite4",
-   "region": "victoria",
-   "sid": "019fb060-927e-7709-b9cb-32c53ec8c895"
   }
  ]
 }
