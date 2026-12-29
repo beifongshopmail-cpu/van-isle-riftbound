@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T23:13:19.614Z",
- "generated_local": "2026-12-28T16:13:19-07:00",
- "window_start": "2026-12-28T07:00:00.000Z",
+ "generated_at": "2026-12-29T07:55:36.926Z",
+ "generated_local": "2026-12-29T00:55:36-07:00",
+ "window_start": "2026-12-29T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 32,
-   "added": 32
+   "returned": 31,
+   "added": 31
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 47,
-  "unique": 106,
-  "prev_unique": 88,
+  "fetched": 46,
+  "unique": 104,
+  "prev_unique": 106,
   "recent": [
-   {
-    "d": "2026-12-15",
-    "n": 69
-   },
    {
     "d": "2026-12-16",
     "n": 70
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-28",
     "n": 106
+   },
+   {
+    "d": "2026-12-29",
+    "n": 104
    }
   ]
  },
@@ -235,63 +235,11 @@
  "store_posts": {
   "run": "2026-12-28",
   "listed": 110,
-  "added": 59,
+  "added": 58,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117695648918086433",
-   "name": "Nexus Night December wk5",
-   "type": "nexus",
-   "start": "2026-12-28T17:15:00-07:00",
-   "end": null,
-   "day": "2026-12-28",
-   "time": "5:15 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "515 Chatham St #101, Victoria, BC V8T 1E1, Canada",
-   "region": "victoria",
-   "cap": 14,
-   "reg": 1,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "st840708447764",
-   "name": "Riftbound Nexus Night at Everything Games",
-   "type": "other",
-   "start": "2026-12-28T18:30:00-07:00",
-   "end": null,
-   "day": "2026-12-28",
-   "time": "6:30 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 16866,
-   "store": "Everything Games",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-28",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "st172765341368",
    "name": "Nexus Night",
@@ -750,7 +698,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 8,
+   "reg": 9,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -1590,7 +1538,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 11,
+   "reg": 12,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -2501,7 +2449,7 @@
    "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 0,
+   "reg": 1,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,
@@ -2948,7 +2896,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 28,
-   "reg": 0,
+   "reg": 1,
    "cents": 1000,
    "currency": "CAD",
    "updated": null,
