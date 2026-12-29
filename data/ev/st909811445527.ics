@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st909811445527@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270122T180000
+DTEND;TZID=America/Vancouver:20270122T210000
+SUMMARY:Legacy Pre-Rift
+LOCATION:Nexus Games and Hobbies
+DESCRIPTION:Event\nNexus Games and Hobbies\, Campbell River\n$45.00 CAD\nFr
+ om the store's own post\, not on PlayRiftbound. Check with the store befor
+ e you go.\nThe post: https://playriftbound.com/en-US/events?q=Campbell+Riv
+ er%2C+BC%2C+Canada&lat=50.033122600000006&lng=-125.2733354&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Campbell+River%2C+BC%2C+Canada
+ &lat=50.033122600000006&lng=-125.2733354&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RAVI - Nexus Games and Hobbies\, Campbell River
+X-WR-TIMEZONE:America/Vancouver
+X-WR-CALDESC:Riftbound events on Vancouver Island. Sign-ups happen on each 
+ event's own page.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:st909811445527@van-isle-riftbound
+DTSTAMP:20261229T203900Z
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+SUMMARY:Legacy Pre-Rift
+LOCATION:Nexus Games and Hobbies
+DESCRIPTION:Event\nNexus Games and Hobbies\, Campbell River\n$45.00 CAD\nFr
+ om the store's own post\, not on PlayRiftbound. Check with the store befor
+ e you go.\nThe post: https://playriftbound.com/en-US/events?q=Campbell+Riv
+ er%2C+BC%2C+Canada&lat=50.033122600000006&lng=-125.2733354&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Campbell+River%2C+BC%2C+Canada
+ &lat=50.033122600000006&lng=-125.2733354&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:st710143876460@van-isle-riftbound
+DTSTAMP:20261229T203900Z
+DTSTART:20270123T190000Z
+DTEND:20270123T220000Z
+SUMMARY:Legacy Pre-Rift #2
+LOCATION:Nexus Games and Hobbies
+DESCRIPTION:Event\nNexus Games and Hobbies\, Campbell River\n$45.00 CAD\nFr
+ om the store's own post\, not on PlayRiftbound. Check with the store befor
+ e you go.\nThe post: https://playriftbound.com/en-US/events?q=Campbell+Riv
+ er%2C+BC%2C+Canada&lat=50.033122600000006&lng=-125.2733354&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Campbell+River%2C+BC%2C+Canada
+ &lat=50.033122600000006&lng=-125.2733354&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:st114895485368@van-isle-riftbound
+DTSTAMP:20261229T203900Z
+DTSTART:20270206T190000Z
+DTEND:20270206T220000Z
+SUMMARY:Legacy Nexus Cup
+LOCATION:Nexus Games and Hobbies
+DESCRIPTION:Event\nNexus Games and Hobbies\, Campbell River\n$10.00 CAD\nFr
+ om the store's own post\, not on PlayRiftbound. Check with the store befor
+ e you go.\nThe post: https://playriftbound.com/en-US/events?q=Campbell+Riv
+ er%2C+BC%2C+Canada&lat=50.033122600000006&lng=-125.2733354&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Campbell+River%2C+BC%2C+Canada
+ &lat=50.033122600000006&lng=-125.2733354&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

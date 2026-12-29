@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st114895485368@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270206T120000
+DTEND;TZID=America/Vancouver:20270206T150000
+SUMMARY:Legacy Nexus Cup
+LOCATION:Nexus Games and Hobbies
+DESCRIPTION:Event\nNexus Games and Hobbies\, Campbell River\n$10.00 CAD\nFr
+ om the store's own post\, not on PlayRiftbound. Check with the store befor
+ e you go.\nThe post: https://playriftbound.com/en-US/events?q=Campbell+Riv
+ er%2C+BC%2C+Canada&lat=50.033122600000006&lng=-125.2733354&distance=40234
+URL:https://playriftbound.com/en-US/events?q=Campbell+River%2C+BC%2C+Canada
+ &lat=50.033122600000006&lng=-125.2733354&distance=40234
+CATEGORIES:Event
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
