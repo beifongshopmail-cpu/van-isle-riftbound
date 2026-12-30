@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T20:39:00.761Z",
- "generated_local": "2026-12-29T13:39:00-07:00",
- "window_start": "2026-12-29T07:00:00.000Z",
+ "generated_at": "2026-12-30T07:41:05.549Z",
+ "generated_local": "2026-12-30T00:41:05-07:00",
+ "window_start": "2026-12-30T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
@@ -160,13 +160,9 @@
  ],
  "totals": {
   "fetched": 46,
-  "unique": 107,
-  "prev_unique": 104,
+  "unique": 105,
+  "prev_unique": 107,
   "recent": [
-   {
-    "d": "2026-12-16",
-    "n": 70
-   },
    {
     "d": "2026-12-17",
     "n": 68
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-29",
     "n": 107
+   },
+   {
+    "d": "2026-12-30",
+    "n": 105
    }
   ]
  },
@@ -235,65 +235,11 @@
  "store_posts": {
   "run": "2026-12-29",
   "listed": 111,
-  "added": 61,
+  "added": 59,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st172765341368",
-   "name": "Nexus Night",
-   "type": "other",
-   "start": "2026-12-29T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-29",
-   "time": "6:00 PM",
-   "venue": "Colossal Cards & Collectables",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1000,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 15103,
-   "store": "Colossal Victoria",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-29",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "st806841143087",
-   "name": "Nexus Night Tuesday",
-   "type": "other",
-   "start": "2026-12-29T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-29",
-   "time": "6:00 PM",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 4294,
-   "store": "Skyhaven",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events/1290285",
-   "conf": "2026-12-29",
-   "swiss": null,
-   "cut": null
-  },
   {
    "id": "rb117865954046523555",
    "name": "Gauntlet Games Nexus Night",
@@ -307,7 +253,7 @@
    "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 2,
+   "reg": 4,
    "cents": 500,
    "currency": "CAD",
    "updated": null,
@@ -698,7 +644,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 9,
+   "reg": 12,
    "cents": 2000,
    "currency": "CAD",
    "updated": null,

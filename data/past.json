@@ -421,18 +421,6 @@
    "store": "Colossal Victoria",
    "region": "victoria",
    "sid": 15103
-  },
-  {
-   "id": "rb117454304230078174",
-   "name": "Skyhaven Sunday Nexus Night",
-   "type": "nexus",
-   "start": "2026-11-29T17:00:00-07:00",
-   "day": "2026-11-29",
-   "venue": "Skyhaven Games",
-   "city": "Victoria",
-   "store": "Skyhaven",
-   "region": "victoria",
-   "sid": 4294
   }
  ]
 }
