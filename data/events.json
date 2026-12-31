@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T20:05:09.270Z",
- "generated_local": "2026-12-30T13:05:09-07:00",
- "window_start": "2026-12-30T07:00:00.000Z",
+ "generated_at": "2026-12-31T07:44:50.565Z",
+ "generated_local": "2026-12-31T00:44:50-07:00",
+ "window_start": "2026-12-31T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 31,
-   "added": 31
+   "returned": 32,
+   "added": 32
   },
   {
    "name": "Sidney",
@@ -35,8 +35,8 @@
    "name": "Nanaimo",
    "region": "island",
    "source": "playriftbound",
-   "returned": 3,
-   "added": 3
+   "returned": 2,
+   "added": 2
   },
   {
    "name": "Parksville",
@@ -164,10 +164,6 @@
   "prev_unique": 105,
   "recent": [
    {
-    "d": "2026-12-17",
-    "n": 68
-   },
-   {
     "d": "2026-12-18",
     "n": 65
    },
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-30",
     "n": 105
+   },
+   {
+    "d": "2026-12-31",
+    "n": 105
    }
   ]
  },
@@ -240,56 +240,6 @@
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "rb117865954046523555",
-   "name": "Gauntlet Games Nexus Night",
-   "type": "nexus",
-   "start": "2026-12-30T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-30",
-   "time": "6:00 PM",
-   "venue": "Gauntlet Games",
-   "city": "Victoria",
-   "address": "1633 Hillside Ave #103, Victoria, BC V8T 2C4, Canada",
-   "region": "victoria",
-   "cap": 16,
-   "reg": 5,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": 2069,
-   "store": "Gauntlet",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
-  {
-   "id": "rb117797318132663856",
-   "name": "wed dec 30th nexus night",
-   "type": "nexus",
-   "start": "2026-12-30T19:00:00-07:00",
-   "end": null,
-   "day": "2026-12-30",
-   "time": "7:00 PM",
-   "venue": "Sports Card Alley",
-   "city": "Nanaimo",
-   "address": "2220 Bowen Rd, Nanaimo, BC V9S 1H9, Canada",
-   "region": "island",
-   "cap": 16,
-   "reg": 6,
-   "cents": 500,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 2,
-   "sid": "019fb060-93e6-7a79-a82a-fc4762d7e46e",
-   "store": "Sports Card Alley",
-   "swiss": 3,
-   "cut": false,
-   "bo": 3
-  },
   {
    "id": "st171940567355",
    "name": "Learn to Play Riftbound",
@@ -632,6 +582,31 @@
    "bo": 3
   },
   {
+   "id": "rb117878213155925467",
+   "name": "North Park Picture Framing and Collectables Open Play",
+   "type": "open",
+   "start": "2027-01-07T18:00:00-07:00",
+   "end": null,
+   "day": "2027-01-07",
+   "time": "6:00 PM",
+   "venue": "North Park Picture Framing and Collectables",
+   "city": "Victoria",
+   "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
+   "region": "victoria",
+   "cap": 16,
+   "reg": 0,
+   "cents": 0,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 1,
+   "sid": 18437,
+   "store": "North Park Framing",
+   "swiss": 1,
+   "cut": false,
+   "bo": 1
+  },
+  {
    "id": "rb117186764306510911",
    "name": "Skirmish 2 at The Fort",
    "type": "skirmish",
@@ -734,6 +709,31 @@
    "conf": "2026-12-30",
    "swiss": null,
    "cut": null
+  },
+  {
+   "id": "rb117878218855052935",
+   "name": "North Park Picture Framing and Collectables Nexus Nights",
+   "type": "nexus",
+   "start": "2027-01-09T12:00:00-07:00",
+   "end": null,
+   "day": "2027-01-09",
+   "time": "12:00 PM",
+   "venue": "North Park Picture Framing and Collectables",
+   "city": "Victoria",
+   "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
+   "region": "victoria",
+   "cap": 28,
+   "reg": 0,
+   "cents": 500,
+   "currency": "CAD",
+   "updated": null,
+   "round": null,
+   "wins": 1,
+   "sid": 18437,
+   "store": "North Park Framing",
+   "swiss": 5,
+   "cut": false,
+   "bo": 1
   },
   {
    "id": "st436784923607",
@@ -1409,7 +1409,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 16,
-   "reg": 7,
+   "reg": 8,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -1435,7 +1435,7 @@
    "region": "island",
    "cap": 16,
    "reg": 0,
-   "cents": 4000,
+   "cents": 5000,
    "currency": "CAD",
    "updated": null,
    "round": null,
@@ -1459,7 +1459,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 0,
+   "reg": 1,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -1538,7 +1538,7 @@
    "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
    "region": "victoria",
    "cap": 32,
-   "reg": 13,
+   "reg": 14,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -1693,7 +1693,7 @@
    "region": "island",
    "cap": 16,
    "reg": 0,
-   "cents": 4000,
+   "cents": 5000,
    "currency": "CAD",
    "updated": null,
    "round": null,
@@ -1717,7 +1717,7 @@
    "address": "2770 Leigh Rd, Front Unit # 136, Victoria, BC V9B 4G2, Canada",
    "region": "victoria",
    "cap": 18,
-   "reg": 10,
+   "reg": 11,
    "cents": 4500,
    "currency": "CAD",
    "updated": null,
@@ -2948,7 +2948,7 @@
    "address": "250 Jubilee St, Duncan, BC V9L 1W8, Canada",
    "region": "island",
    "cap": 16,
-   "reg": 1,
+   "reg": 2,
    "cents": 4000,
    "currency": "CAD",
    "updated": null,
