@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:st674785029515@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270114T180000
+DTEND;TZID=America/Vancouver:20270114T210000
+SUMMARY:Open Play
+LOCATION:North Park Picture Framing and Collectables
+DESCRIPTION:Open Play\nNorth Park Picture Framing and Collectables\, Victor
+ ia\nFrom the store's own post\, not on PlayRiftbound. Check with the store
+  before you go.\nThe post: https://www.facebook.com/permalink.php?story_fb
+ id=pfbid02LxedvK54Qjc86KQ34qbec3XK11EnRxvxiiYq5aeuHx8kLykpLyY63MPSxtUeP6Uy
+ l&id=61557444613977
+URL:https://www.facebook.com/permalink.php?story_fbid=pfbid02LxedvK54Qjc86K
+ Q34qbec3XK11EnRxvxiiYq5aeuHx8kLykpLyY63MPSxtUeP6Uyl&id=61557444613977
+CATEGORIES:Open Play
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
