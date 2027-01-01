@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//van-isle-riftbound//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rb117883934303371462@van-isle-riftbound
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=America/Vancouver:20270103T113000
+DTEND;TZID=America/Vancouver:20270103T143000
+SUMMARY:Sunday morning nexus "night"
+LOCATION:721 Station Ave\, Victoria\, BC V9B 5R5\, Canada
+DESCRIPTION:Nexus Nights\nEverything Games\, Langford\n15 of 16 spots left\
+ n$6.00 CAD\nSign up: https://playriftbound.com/en-US/events/11788393430337
+ 1462
+URL:https://playriftbound.com/en-US/events/117883934303371462
+CATEGORIES:Nexus Nights
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-31T20:25:58.295Z",
- "generated_local": "2026-12-31T13:25:58-07:00",
- "window_start": "2026-12-31T07:00:00.000Z",
+ "generated_at": "2027-01-01T07:55:31.612Z",
+ "generated_local": "2027-01-01T00:55:31-07:00",
+ "window_start": "2027-01-01T07:00:00.000Z",
  "anchors": [
   {
    "name": "Victoria",
    "region": "victoria",
    "source": "playriftbound",
-   "returned": 32,
-   "added": 32
+   "returned": 33,
+   "added": 33
   },
   {
    "name": "Sidney",
@@ -159,14 +159,10 @@
   }
  ],
  "totals": {
-  "fetched": 46,
-  "unique": 106,
-  "prev_unique": 105,
+  "fetched": 47,
+  "unique": 104,
+  "prev_unique": 106,
   "recent": [
-   {
-    "d": "2026-12-18",
-    "n": 65
-   },
    {
     "d": "2026-12-19",
     "n": 64
@@ -218,6 +214,10 @@
    {
     "d": "2026-12-31",
     "n": 106
+   },
+   {
+    "d": "2027-01-01",
+    "n": 104
    }
   ]
  },
@@ -235,63 +235,11 @@
  "store_posts": {
   "run": "2026-12-31",
   "listed": 113,
-  "added": 60,
+  "added": 57,
   "error": null
  },
  "other_towns": [],
  "events": [
-  {
-   "id": "st171940567355",
-   "name": "Learn to Play Riftbound",
-   "type": "other",
-   "start": "2026-12-31T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-31",
-   "time": "6:00 PM",
-   "venue": "Everything Games",
-   "city": "Langford",
-   "address": "",
-   "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": null,
-   "sid": 16866,
-   "store": "Everything Games",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events/1278919",
-   "conf": "2026-12-31",
-   "swiss": null,
-   "cut": null
-  },
-  {
-   "id": "rb117525501863027294",
-   "name": "North Park Picture Framing and Collectables Open Play",
-   "type": "open",
-   "start": "2026-12-31T18:00:00-07:00",
-   "end": null,
-   "day": "2026-12-31",
-   "time": "6:00 PM",
-   "venue": "North Park Picture Framing and Collectables",
-   "city": "Victoria",
-   "address": "1046 Mason St #4, Victoria, BC V8T 1A3, Canada",
-   "region": "victoria",
-   "cap": 28,
-   "reg": 0,
-   "cents": 0,
-   "currency": "CAD",
-   "updated": null,
-   "round": null,
-   "wins": 1,
-   "sid": 18437,
-   "store": "North Park Framing",
-   "swiss": 5,
-   "cut": false,
-   "bo": 1
-  },
   {
    "id": "st053543516664",
    "name": "Nexus Night",
@@ -345,58 +293,54 @@
    "bo": 3
   },
   {
-   "id": "st129892801547",
-   "name": "Riftbound Nexus Night",
-   "type": "other",
+   "id": "rb117883930415116301",
+   "name": "Saturday evening nexus night",
+   "type": "nexus",
    "start": "2027-01-02T18:00:00-07:00",
    "end": null,
    "day": "2027-01-02",
    "time": "6:00 PM",
    "venue": "Everything Games",
    "city": "Langford",
-   "address": "",
+   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1200,
+   "cap": 32,
+   "reg": 1,
+   "cents": 0,
    "currency": "CAD",
    "updated": null,
    "round": null,
-   "wins": null,
+   "wins": 2,
    "sid": 16866,
    "store": "Everything Games",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-31",
-   "swiss": null,
-   "cut": null
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
-   "id": "st394352744496",
-   "name": "Riftbound Nexus Night",
-   "type": "other",
+   "id": "rb117883934303371462",
+   "name": "Sunday morning nexus \"night\"",
+   "type": "nexus",
    "start": "2027-01-03T11:30:00-07:00",
    "end": null,
    "day": "2027-01-03",
    "time": "11:30 AM",
    "venue": "Everything Games",
    "city": "Langford",
-   "address": "",
+   "address": "721 Station Ave, Victoria, BC V9B 5R5, Canada",
    "region": "victoria",
-   "cap": null,
-   "reg": 0,
-   "cents": 1200,
+   "cap": 16,
+   "reg": 1,
+   "cents": 600,
    "currency": "CAD",
    "updated": null,
    "round": null,
-   "wins": null,
+   "wins": 2,
    "sid": 16866,
    "store": "Everything Games",
-   "src": "store",
-   "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234",
-   "conf": "2026-12-31",
-   "swiss": null,
-   "cut": null
+   "swiss": 3,
+   "cut": false,
+   "bo": 3
   },
   {
    "id": "rb117859575191117377",
